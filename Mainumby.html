@@ -400,6 +400,23 @@
           display: inline-flex;
         }
       }
+      @media (max-width: 480px) {
+        .header-in {
+          gap: 12px;
+        }
+        .logo-img {
+          height: 38px;
+        }
+        .header-cta {
+          padding: 10px 14px;
+          font-size: 12px;
+        }
+        .burger {
+          width: 42px;
+          height: 42px;
+          flex: none;
+        }
+      }
       @media (max-width: 640px) {
         .clock {
           display: none;
@@ -1501,6 +1518,17 @@
         color: rgba(241, 234, 218, 0.55);
         margin-top: 14px;
       }
+      @media (max-width: 640px) {
+        .md-row {
+          grid-template-columns: 30px 1fr;
+          gap: 3px 12px;
+        }
+        .md-price {
+          grid-column: 2;
+          text-align: left;
+          font-size: 12.5px;
+        }
+      }
       .ben-wide {
         grid-column: 1/-1;
         display: flex;
@@ -2011,6 +2039,11 @@
         .ct-grid {
           grid-template-columns: 1fr;
         }
+        .quote,
+        .poli-card {
+          position: static;
+          top: auto;
+        }
       }
       .form-card {
         background: var(--paper-2);
@@ -2063,6 +2096,34 @@
       textarea {
         resize: vertical;
         min-height: 110px;
+      }
+      .check-line {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 4px 0;
+      }
+      .check-line input {
+        width: 18px;
+        height: 18px;
+        flex: none;
+        margin-top: 1px;
+        accent-color: var(--clay);
+        cursor: pointer;
+      }
+      .check-line label {
+        margin: 0;
+        font-size: 14px;
+        letter-spacing: 0;
+        text-transform: none;
+        font-weight: 500;
+        color: var(--ink);
+        cursor: pointer;
+      }
+      .check-note {
+        font-size: 12.5px;
+        color: var(--ink-soft);
+        margin-top: 4px;
       }
       .f-acts {
         display: flex;
@@ -2361,6 +2422,46 @@
         justify-content: space-between;
         font-size: 12.5px;
         color: rgba(241, 234, 218, 0.5);
+      }
+      @media (max-width: 640px) {
+        .foot-brand,
+        .f-col,
+        .f-now {
+          text-align: center;
+        }
+        .foot-brand p {
+          margin-left: auto;
+          margin-right: auto;
+        }
+        .f-social {
+          justify-content: center;
+        }
+        .f-now .big {
+          justify-content: center;
+        }
+        .f-now .ph {
+          margin-left: auto;
+          margin-right: auto;
+        }
+        .foot-bottom {
+          justify-content: center;
+          text-align: center;
+        }
+        footer {
+          padding-bottom: 78px;
+        }
+        .final {
+          padding-left: var(--pad);
+          padding-right: var(--pad);
+        }
+        .final-ctas .btn {
+          max-width: 100%;
+          white-space: normal;
+          word-break: break-word;
+          padding-left: 18px;
+          padding-right: 18px;
+          font-size: 12.5px;
+        }
       }
 
       /* ================= Lightbox ================= */
@@ -2839,10 +2940,11 @@
           </p>
           <div class="place-cols">
             <p class="reveal" data-delay="1">
-              Estamos en pleno centro de Chajarí: la peatonal, los comercios y
-              la gastronomía quedan a un corto paseo, y las <b>Termas</b> y el
-              <b>Lago Salto Grande</b> a un viaje cortísimo. Vengas por termas,
-              por el lago o por trabajo, todo está cerca.
+              Estamos en pleno centro de Chajarí: la calle Urquiza, comercial y
+              llena de locales y opciones gastronómicas, queda a un corto paseo,
+              y las <b>Termas</b> y el <b>Lago Salto Grande</b> a un viaje
+              cortísimo. Vengas por termas, por el lago o por trabajo, todo está
+              cerca.
             </p>
             <p class="reveal" data-delay="2">
               Dentro del hotel, la promesa es la misma todos los días:
@@ -3108,31 +3210,28 @@
 
             <article class="ben reveal">
               <div class="ben-ico"><i data-lucide="utensils"></i></div>
-              <h3>Alianzas gastronómicas</h3>
+              <h3>Alianzas locales</h3>
               <p class="sub">
-                Beneficios exclusivos y opciones de media pensión para huéspedes
-                en restaurantes aliados de Chajarí:
+                Beneficios exclusivos para huéspedes con aliados de Chajarí:
               </p>
               <div class="menu-day">
                 <div class="md-row">
                   <span class="md-course">01</span
-                  ><span class="md-dish">Don Francisco</span
-                  ><span class="md-price">Beneficio para huéspedes</span>
+                  ><span class="md-dish">Don Francisco All Day</span
+                  ><span class="md-price"
+                    >Restaurante · beneficios y media pensión</span
+                  >
                 </div>
                 <div class="md-row">
                   <span class="md-course">02</span
-                  ><span class="md-dish">Don Pedro</span
-                  ><span class="md-price">Beneficio para huéspedes</span>
-                </div>
-                <div class="md-row">
-                  <span class="md-course">03</span
                   ><span class="md-dish">Punto Vital</span
-                  ><span class="md-price">Beneficio para huéspedes</span>
+                  ><span class="md-price"
+                    >Masajes y relax · beneficio para huéspedes</span
+                  >
                 </div>
               </div>
               <p class="rest-note">
-                Pedí el detalle de cada beneficio y las opciones de media
-                pensión en recepción o por WhatsApp.
+                Pedí el detalle de cada beneficio en recepción o por WhatsApp.
               </p>
               <div class="ben-act">
                 <a href="#" class="link-wa wa-link" data-ctx="alianzas"
@@ -3269,6 +3368,27 @@
                   Financiamiento Mainumby
                 </button>
               </div>
+              <p class="mod-label b-title" style="margin-top: 22px">
+                Horarios especiales (sujeto a disponibilidad)
+              </p>
+              <div class="mod-row" id="timeChips">
+                <button
+                  type="button"
+                  class="mod-chip"
+                  data-extra="early"
+                  aria-pressed="false"
+                >
+                  Early check-in (antes de 12:00)
+                </button>
+                <button
+                  type="button"
+                  class="mod-chip"
+                  data-extra="late"
+                  aria-pressed="false"
+                >
+                  Late check-out (después de 10:00)
+                </button>
+              </div>
               <p class="b-error" id="bError" role="alert"></p>
               <button type="button" class="btn btn-solid b-submit" id="simLoad">
                 Cargar estos datos en la consulta
@@ -3302,9 +3422,9 @@
               <p class="ub-addr">
                 <i data-lucide="map-pin"></i
                 ><span
-                  >En pleno centro de la ciudad, a metros de la peatonal, del
-                  comercio y de la gastronomía local. Las Termas y el Lago Salto
-                  Grande quedan a un viaje cortísimo.</span
+                  >En pleno centro de la ciudad, a metros de locales comerciales
+                  y de la gastronomía local. Las Termas y el Lago Salto Grande
+                  quedan a un viaje cortísimo.</span
                 >
               </p>
               <p class="ub-addr">
@@ -3437,6 +3557,23 @@
                     </select>
                   </div>
                   <div class="field full">
+                    <div class="check-line">
+                      <input type="checkbox" id="fEarly" />
+                      <label for="fEarly"
+                        >Early check-in (ingreso antes de 12:00)</label
+                      >
+                    </div>
+                    <div class="check-line">
+                      <input type="checkbox" id="fLate" />
+                      <label for="fLate"
+                        >Late check-out (salida después de 10:00)</label
+                      >
+                    </div>
+                    <p class="check-note">
+                      Se cobra media estadía extra, sujeto a disponibilidad.
+                    </p>
+                  </div>
+                  <div class="field full">
                     <label for="fMsg">Mensaje</label
                     ><textarea
                       id="fMsg"
@@ -3473,6 +3610,14 @@
                 <div class="poli-row">
                   <i data-lucide="clock"></i>
                   <div><b>Check-out:</b> hasta las 10:00 hs</div>
+                </div>
+                <div class="poli-row">
+                  <i data-lucide="clock-4"></i>
+                  <div>
+                    <b>Early check-in / late check-out:</b> ingresá más temprano
+                    o salí más tarde con un cargo de media estadía extra, sujeto
+                    a disponibilidad. Consultanos.
+                  </div>
                 </div>
               </div>
               <div class="poli-block">
@@ -3740,6 +3885,10 @@
 
     <script src="https://unpkg.com/lucide@latest"></script>
     <script>
+      /* Media estadía extra por early check-in / late check-out.
+         Ajustá acá el valor si cambia la política (0.5 = media estadía). */
+      const MEDIA_ESTADIA = 0.5;
+
       /* ════════════════════════════════════════════════════════════════
    ARCHIVOS — ÚNICO LUGAR DONDE TOCAR LAS RUTAS DE IMÁGENES Y LOGOS.
    Poné entre comillas el nombre REAL de tus archivos tal cual están
@@ -3974,9 +4123,9 @@
           },
           {
             src: R("chCentro"),
-            label: "Centro y peatonal",
+            label: "Centro comercial",
             title: "Centro y comercio",
-            p: "La peatonal, las ferias y los comercios del centro, a un breve paseo de la puerta del hotel.",
+            p: "Los locales, las ferias y el comercio del centro, a un breve paseo de la puerta del hotel.",
             tags: ["A metros"],
             w: 320,
             ar: "1/1",
@@ -4178,7 +4327,7 @@
           financiamiento:
             "¡Hola Hotel Mainumby! Me interesa el Financiamiento Mainumby para pagar mi estadía por partes. ¿Me cuentan cómo funciona?",
           alianzas:
-            "¡Hola Hotel Mainumby! Quiero conocer los beneficios en los restaurantes aliados (Don Francisco, Don Pedro, Punto Vital).",
+            "¡Hola Hotel Mainumby! Quiero conocer los beneficios de las alianzas locales (Don Francisco All Day y Punto Vital).",
           grupos:
             "¡Hola Hotel Mainumby! Somos un grupo/delegación y queremos consultar tarifas especiales para contingentes.",
           ubicacion:
@@ -4631,7 +4780,9 @@
         errEl = $("#bError");
       const gNum = $("#guestCount");
       let guests = 2,
-        mod = "efectivo";
+        mod = "efectivo",
+        earlyOn = false,
+        lateOn = false;
       const selRoom = () =>
         ROOMS.find(
           (r) =>
@@ -4705,6 +4856,46 @@
           calc();
         }),
       );
+      $$("#timeChips .mod-chip").forEach((ch) =>
+        ch.addEventListener("click", () => {
+          const on = !ch.classList.contains("active");
+          ch.classList.toggle("active", on);
+          ch.setAttribute("aria-pressed", on ? "true" : "false");
+          if (ch.dataset.extra === "early") earlyOn = on;
+          if (ch.dataset.extra === "late") lateOn = on;
+          calc();
+        }),
+      );
+
+      /* Motor único de cálculo: lo usan simulador, formulario y ticket */
+      function calcularEstadia({ room, pax, nights, modality, early, late }) {
+        const rate =
+          room.rates[Math.min(Math.max(pax, room.capMin), room.capMax)] ??
+          room.rates[room.capMin];
+        const base = rate * nights;
+        const pct = modality === "efectivo" ? (nights >= 3 ? 10 : 7) : 0;
+        const disc = Math.round((base * pct) / 100);
+        const media = Math.round(rate * MEDIA_ESTADIA);
+        const earlyAmount = early ? media : 0;
+        const lateAmount = late ? media : 0;
+        const extras = earlyAmount + lateAmount;
+        const total = base - disc + extras;
+        const sena = Math.round(total * 0.25);
+        const saldo = total - sena;
+        return {
+          rate,
+          base,
+          pct,
+          disc,
+          media,
+          earlyAmount,
+          lateAmount,
+          extras,
+          total,
+          sena,
+          saldo,
+        };
+      }
 
       function calc() {
         errEl.textContent = "";
@@ -4723,13 +4914,14 @@
           lucide.createIcons();
           return;
         }
-        const rate = r.rates[guests] ?? r.rates[r.capMin];
-        const base = rate * nights;
-        const pct = mod === "efectivo" ? (nights >= 3 ? 10 : 7) : 0;
-        const disc = Math.round((base * pct) / 100),
-          total = base - disc;
-        const sena = Math.round(total * 0.25),
-          saldo = total - sena;
+        const q = calcularEstadia({
+          room: r,
+          pax: guests,
+          nights,
+          modality: mod,
+          early: earlyOn,
+          late: lateOn,
+        });
         const modName = {
           efectivo: "Efectivo",
           transferencia: "Transferencia",
@@ -4737,20 +4929,30 @@
         }[mod];
         quoteEl.innerHTML = `<p class="b-title">Desglose en vivo — ${r.name}</p>
     <div class="q-rows">
-      <div class="q-row"><span>Tarifa por noche (${guests} pax)</span><span>${fmt.format(rate)}</span></div>
-      <div class="q-row"><span>${nights} noche${nights > 1 ? "s" : ""}</span><span>${fmt.format(base)}</span></div>
+      <div class="q-row"><span>Tarifa por noche (${guests} pax)</span><span>${fmt.format(q.rate)}</span></div>
+      <div class="q-row"><span>${nights} noche${nights > 1 ? "s" : ""}</span><span>${fmt.format(q.base)}</span></div>
       ${
-        pct
-          ? `<div class="q-row disc"><span>Descuento efectivo (${pct}% — ${nights >= 3 ? "3 noches o más" : "menos de 3 noches"})</span><span>−${fmt.format(disc)}</span></div>`
+        q.pct
+          ? `<div class="q-row disc"><span>Descuento efectivo (${q.pct}% — ${nights >= 3 ? "3 noches o más" : "menos de 3 noches"})</span><span>−${fmt.format(q.disc)}</span></div>`
           : `<div class="q-row"><span>Modalidad</span><span>${modName}</span></div>`
       }
-      <div class="q-row"><span>Total de la estadía</span><span>${fmt.format(total)}</span></div>
+      ${
+        earlyOn
+          ? `<div class="q-row"><span>Early check-in · media estadía</span><span>${fmt.format(q.earlyAmount)}</span></div>`
+          : ""
+      }
+      ${
+        lateOn
+          ? `<div class="q-row"><span>Late check-out · media estadía</span><span>${fmt.format(q.lateAmount)}</span></div>`
+          : ""
+      }
+      <div class="q-row"><span>Total de la estadía</span><span>${fmt.format(q.total)}</span></div>
     </div>
-    <div class="q-sena"><span>${mod === "financiamiento" ? "Primer pago sugerido (25%)" : "Seña para confirmar (25%)"}</span><span>${fmt.format(sena)}</span></div>
+    <div class="q-sena"><span>${mod === "financiamiento" ? "Primer pago sugerido (25%)" : "Seña para confirmar (25%)"}</span><span>${fmt.format(q.sena)}</span></div>
     <p class="q-hint">${
       mod === "financiamiento"
-        ? `Saldo: ${fmt.format(saldo)} en transferencias parciales antes del ingreso, con comprobante y saldo en cada pago.`
-        : `Saldo al ingreso: ${fmt.format(saldo)}.${mod !== "efectivo" ? " El 7% u 10% aplica solo abonando en efectivo." : ""}`
+        ? `Saldo: ${fmt.format(q.saldo)} en transferencias parciales antes del ingreso, con comprobante y saldo en cada pago.`
+        : `Saldo al ingreso: ${fmt.format(q.saldo)}.${mod !== "efectivo" ? " El 7% u 10% aplica solo abonando en efectivo." : ""}`
     }</p>`;
       }
       renderGuests();
@@ -4770,15 +4972,31 @@
           toast("Revisa las fechas de tu estadía.", "calendar-x");
           return;
         }
+        const nights = Math.round(
+          (parseD(checkout.value) - parseD(checkin.value)) / 864e5,
+        );
+        const q = calcularEstadia({
+          room: r,
+          pax: guests,
+          nights,
+          modality: mod,
+          early: earlyOn,
+          late: lateOn,
+        });
+        const modName = {
+          efectivo: "Efectivo",
+          transferencia: "Transferencia",
+          financiamiento: "Financiamiento Mainumby",
+        }[mod];
         $("#fCat").value = r.id;
         fillFPax();
-        $("#fPax").value = Math.min(guests, +$("#fPax").value || guests);
+        $("#fPax").value = String(guests);
         $("#fMod").value = mod;
-        if (!$("#fIn").value) $("#fIn").value = checkin.value;
-        if (!$("#fOut").value) $("#fOut").value = checkout.value;
-        const totalTxt =
-          quoteEl.querySelector(".q-total span:last-child")?.textContent || "";
-        const sum = `Simulación: ${r.name}, ${guests} personas, ${Math.round((parseD(checkout.value) - parseD(checkin.value)) / 864e5)} noche(s), modalidad ${mod}. Total estimado ${totalTxt}.`;
+        $("#fIn").value = checkin.value;
+        $("#fOut").value = checkout.value;
+        $("#fEarly").checked = earlyOn;
+        $("#fLate").checked = lateOn;
+        const sum = `Simulación: ${r.name}, ${guests} personas, ${nights} noche(s), modalidad ${modName}. Total estimado: ${fmt.format(q.total)}. Seña (25%): ${fmt.format(q.sena)}. Early check-in: ${earlyOn ? "Sí" : "No"} · Late check-out: ${lateOn ? "Sí" : "No"}.`;
         const msg = $("#fMsg");
         msg.value = msg.value.trim() ? msg.value.trim() + "\n\n" + sum : sum;
         $("#consulta").scrollIntoView({ behavior: "smooth" });
@@ -4854,6 +5072,28 @@
         }
       });
 
+      function calcForm() {
+        const v = (id) => $(id).value.trim();
+        if (!v("#fIn") || !v("#fOut")) return null;
+        const nights = Math.round(
+          (parseD(v("#fOut")) - parseD(v("#fIn"))) / 864e5,
+        );
+        if (nights < 1) return { nights };
+        const room = ROOMS.find((r) => r.id === v("#fCat"));
+        return {
+          nights,
+          room,
+          ...calcularEstadia({
+            room,
+            pax: +v("#fPax"),
+            nights,
+            modality: $("#fMod").value,
+            early: $("#fEarly").checked,
+            late: $("#fLate").checked,
+          }),
+        };
+      }
+
       function buildText() {
         const v = (id) => $(id).value.trim();
         const lines = [
@@ -4868,16 +5108,22 @@
           `• Personas: ${v("#fPax")}`,
           `• Modalidad de pago: ${$("#fMod").selectedOptions[0].textContent}`,
         ];
-        if (v("#fIn") && v("#fOut")) {
-          const n = Math.round(
-            (parseD(v("#fOut")) - parseD(v("#fIn"))) / 864e5,
-          );
-          if (n > 0) lines.push(`• Noches: ${n}`);
-          if (n < 1)
+        const est = calcForm();
+        if (est) {
+          if (est.nights > 0) {
+            lines.push(`• Noches: ${est.nights}`);
+            lines.push(`• Total estimado: ${fmt.format(est.total)}`);
+            lines.push(
+              `• ${$("#fMod").value === "financiamiento" ? "Primer pago sugerido (25%)" : "Seña (25%)"}: ${fmt.format(est.sena)}`,
+            );
+          } else {
             lines.push(
               "• (Atención: la fecha de salida es anterior o igual a la de ingreso)",
             );
+          }
         }
+        lines.push(`• Early check-in: ${$("#fEarly").checked ? "Sí" : "No"}`);
+        lines.push(`• Late check-out: ${$("#fLate").checked ? "Sí" : "No"}`);
         if (v("#fMsg")) lines.push(`• Mensaje: ${v("#fMsg")}`);
         lines.push("", "Enviado desde la web de Hotel Mainumby.");
         return lines.join("\n");
@@ -4900,21 +5146,12 @@
         if (!validate()) return null;
         const v = (id) => $(id).value.trim();
         const r = ROOMS.find((x) => x.id === v("#fCat"));
-        let nights = null,
-          total = null,
-          sena = null;
-        if (v("#fIn") && v("#fOut")) {
-          nights = Math.round((parseD(v("#fOut")) - parseD(v("#fIn"))) / 864e5);
-          if (nights > 0) {
-            const modV = $("#fMod").value,
-              rate =
-                r.rates[Math.min(Math.max(+v("#fPax"), r.capMin), r.capMax)];
-            const base = rate * nights,
-              pct = modV === "efectivo" ? (nights >= 3 ? 10 : 7) : 0;
-            total = Math.round(base) - Math.round((base * pct) / 100);
-            sena = Math.round(total * 0.25);
-          }
-        }
+        const est = calcForm();
+        const nights = est ? est.nights : null,
+          total = est && est.nights > 0 ? est.total : null,
+          sena = est && est.nights > 0 ? est.sena : null,
+          early = est && est.nights > 0 ? est.earlyAmount : 0,
+          late = est && est.nights > 0 ? est.lateAmount : 0;
         const ref =
           "HM-" +
           Array.from(
@@ -4950,7 +5187,7 @@
               toast("Consulta copiada.", "copy");
             });
         }
-        return { ref, r, nights, total, sena };
+        return { ref, r, nights, total, sena, early, late };
       }
       function showTicket(d) {
         const v = (id) => $(id).value.trim();
@@ -4968,6 +5205,8 @@
         <dt>Llegada</dt><dd>${v("#fIn") ? cap1(fmtDate.format(parseD(v("#fIn")))) : "a definir"}</dd>
         <dt>Salida</dt><dd>${v("#fOut") ? cap1(fmtDate.format(parseD(v("#fOut")))) : "a definir"}</dd>
         <dt>Modalidad</dt><dd>${modName}</dd>
+        ${d.early ? `<dt>Early check-in (media estadía)</dt><dd>${fmt.format(d.early)}</dd>` : ""}
+        ${d.late ? `<dt>Late check-out (media estadía)</dt><dd>${fmt.format(d.late)}</dd>` : ""}
         ${d.total ? `<dt>Total estimado</dt><dd>${fmt.format(d.total)}</dd>` : ""}
         ${d.sena ? `<dt>${$("#fMod").value === "financiamiento" ? "Primer pago sugerido (25%)" : "Seña (25%)"}</dt><dd>${fmt.format(d.sena)}</dd>` : ""}
       </dl>
