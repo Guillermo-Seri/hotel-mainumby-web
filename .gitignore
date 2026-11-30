@@ -1,0 +1,18 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+.vercel/
+
+# Originales y material fuente: no se usan en el sitio publicado
+/assets/_original/
+/Espacios comunes y afueras/
+/habitaciones premium/
+/habitaciones standard/
+/habitaciones superior/
+/imagenes de chajari/
+/logos/
+
+# Informes internos de trabajo
+/IMAGENES-APLICADAS.md
+/IMAGENES-PENDIENTES.md

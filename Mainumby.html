@@ -1,0 +1,5013 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotel Mainumby · Chajarí, Entre Ríos — Sentite como en casa</title>
+    <meta
+      name="description"
+      content="Hotel Mainumby: hotel céntrico en Chajarí, Entre Ríos. Habitaciones Standard, Superior y Premium, desayuno incluido, ascensor, limpieza diaria y atención personalizada. A minutos de las Termas y del Lago Salto Grande."
+    />
+    <meta property="og:title" content="Hotel Mainumby · Chajarí, Entre Ríos" />
+    <meta
+      property="og:description"
+      content="Céntrico, tranquilo y con la calidez de gente de la casa. Urquiza 1040, Chajarí."
+    />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:image" content="assets/exteriores/fachada-1.jpg" />
+    <meta name="theme-color" content="#191510" />
+    <!-- Favicon: si subís assets/logo/favicon.png se usa tu archivo; mientras tanto, un asterisco neutro -->
+    <link
+      rel="icon"
+      id="favicon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8' stroke='%23221D14' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Hotel",
+        "name": "Hotel Mainumby",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Urquiza 1040",
+          "addressLocality": "Chajarí",
+          "addressRegion": "Entre Ríos",
+          "addressCountry": "AR"
+        },
+        "email": "hotelmainumbyreservas@gmail.com",
+        "sameAs": ["https://www.instagram.com/hotel_mainumby_chajari/"],
+        "checkinTime": "12:00",
+        "checkoutTime": "10:00",
+        "priceRange": "ARS $48.300 – $263.000"
+      }
+    </script>
+    <style>
+      /* ================= Base — paleta del primer prototipo ================= */
+      :root {
+        --paper: #f4efe4;
+        --paper-2: #eae2d0;
+        --ink: #221d14;
+        --ink-soft: #6e6350;
+        --clay: #a24b28;
+        --clay-soft: #c98f5f;
+        --dark: #191510;
+        --cream: #f1eada;
+        --gold: #d9a441; /* dorado mínimo: solo insignia Financiamiento y números de descuento */
+        --line: rgba(34, 29, 20, 0.15);
+        --line-dark: rgba(241, 234, 218, 0.14);
+        --pad: clamp(20px, 5vw, 76px);
+        --radius: 6px;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Instrument Sans", sans-serif;
+        background: var(--paper);
+        color: var(--ink);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+      body.locked {
+        overflow: hidden;
+      }
+      ::selection {
+        background: var(--clay);
+        color: var(--cream);
+      }
+      img {
+        display: block;
+        max-width: 100%;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      button {
+        font: inherit;
+        color: inherit;
+        background: none;
+        border: none;
+        cursor: pointer;
+      }
+      section {
+        scroll-margin-top: 96px;
+      }
+      h1,
+      h2,
+      h3,
+      .serif {
+        font-family: "Fraunces", serif;
+        font-optical-sizing: auto;
+        font-weight: 500;
+        letter-spacing: -0.015em;
+      }
+      em {
+        font-style: italic;
+        color: var(--clay);
+      }
+      .dark em {
+        color: var(--clay-soft);
+      }
+      :focus-visible {
+        outline: 2px solid var(--clay);
+        outline-offset: 3px;
+        border-radius: 2px;
+      }
+      .skip {
+        position: fixed;
+        left: -999px;
+        top: 8px;
+        z-index: 3000;
+        background: var(--ink);
+        color: var(--paper);
+        padding: 10px 18px;
+        border-radius: 999px;
+      }
+      .skip:focus {
+        left: 8px;
+      }
+      .container {
+        max-width: 1320px;
+        margin: 0 auto;
+        padding-left: var(--pad);
+        padding-right: var(--pad);
+      }
+      .label {
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+      }
+      .dark .label {
+        color: var(--clay-soft);
+      }
+      .grain {
+        position: fixed;
+        inset: 0;
+        z-index: 1500;
+        pointer-events: none;
+        opacity: 0.055;
+        background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2"/></filter><rect width="140" height="140" filter="url(%23n)"/></svg>');
+      }
+      .lucide {
+        width: 17px;
+        height: 17px;
+        flex: none;
+      }
+
+      /* Logo lockup: tu PNG tal cual (sin filtros ni recortes). Si falta, solo texto del nombre. */
+      .logo-img {
+        height: 44px;
+        width: auto;
+        max-width: 230px;
+        object-fit: contain;
+      }
+      .brand-txt b {
+        font-family: "Fraunces", serif;
+        font-style: italic;
+        font-weight: 600;
+        font-size: 21px;
+        display: block;
+      }
+      .brand-txt span {
+        font-size: 9.5px;
+        letter-spacing: 0.32em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+        font-weight: 700;
+        display: block;
+        margin-top: 2px;
+      }
+      .dark-brand .logo-img {
+        height: 40px;
+      }
+
+      /* ================= Botones ================= */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 15px 28px;
+        border-radius: 999px;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        border: 1px solid transparent;
+        transition:
+          background 0.3s,
+          color 0.3s,
+          border-color 0.3s,
+          transform 0.3s;
+      }
+      .btn .lucide {
+        width: 16px;
+        height: 16px;
+        transition: transform 0.3s;
+      }
+      .btn:hover .lucide {
+        transform: translateX(4px);
+      }
+      .btn-solid {
+        background: var(--ink);
+        color: var(--paper);
+      }
+      .btn-solid:hover {
+        background: var(--clay);
+        transform: translateY(-1px);
+      }
+      .btn-gold {
+        background: var(--gold);
+        color: var(--dark);
+      }
+      .btn-gold:hover {
+        filter: brightness(1.06);
+        transform: translateY(-1px);
+      }
+      .btn-ghost {
+        border-color: var(--line);
+        color: var(--ink);
+      }
+      .btn-ghost:hover {
+        background: var(--ink);
+        color: var(--paper);
+      }
+      .btn-ghost:hover .lucide {
+        transform: translateX(0);
+      }
+      .dark .btn-ghost {
+        border-color: var(--line-dark);
+        color: var(--cream);
+      }
+      .dark .btn-ghost:hover {
+        background: var(--cream);
+        color: var(--dark);
+      }
+      .link-wa {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 600;
+        font-size: 14px;
+        color: var(--clay);
+        border-bottom: 1px solid currentColor;
+        padding-bottom: 2px;
+      }
+      .link-wa:hover {
+        color: var(--ink);
+      }
+      .dark .link-wa {
+        color: var(--clay-soft);
+      }
+      .dark .link-wa:hover {
+        color: var(--cream);
+      }
+
+      /* ================= Header ================= */
+      .site-header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        border-bottom: 1px solid transparent;
+        transition:
+          background 0.35s,
+          border-color 0.35s;
+      }
+      .site-header.scrolled {
+        background: rgba(244, 239, 228, 0.85);
+        backdrop-filter: blur(14px);
+        border-bottom-color: var(--line);
+      }
+      .header-in {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        padding: 14px var(--pad);
+      }
+      .nav {
+        margin-left: auto;
+        display: flex;
+        gap: 26px;
+      }
+      .nav a {
+        font-size: 13px;
+        font-weight: 500;
+        position: relative;
+        padding: 4px 0;
+      }
+      .nav a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        height: 1px;
+        background: var(--ink);
+        transform: scaleX(0);
+        transform-origin: right;
+        transition: transform 0.35s;
+      }
+      .nav a:hover::after {
+        transform: scaleX(1);
+        transform-origin: left;
+      }
+      .h-social {
+        display: flex;
+        gap: 8px;
+      }
+      .h-social a {
+        width: 36px;
+        height: 36px;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition:
+          background 0.3s,
+          color 0.3s,
+          border-color 0.3s;
+      }
+      .h-social a:hover {
+        background: var(--ink);
+        color: var(--paper);
+        border-color: var(--ink);
+      }
+      .h-social .lucide {
+        width: 15px;
+        height: 15px;
+      }
+      .clock {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        font-size: 13px;
+        color: var(--ink-soft);
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+      .dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--clay);
+        animation: pulse 2.4s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 0.35;
+          transform: scale(0.7);
+        }
+      }
+      .header-cta {
+        padding: 11px 22px;
+      }
+      .burger {
+        display: none;
+        width: 44px;
+        height: 44px;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        align-items: center;
+        justify-content: center;
+      }
+      @media (max-width: 1080px) {
+        .nav,
+        .h-social {
+          display: none;
+        }
+        .burger {
+          display: inline-flex;
+        }
+      }
+      @media (max-width: 640px) {
+        .clock {
+          display: none;
+        }
+      }
+
+      /* ================= Menú overlay ================= */
+      .menu-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 900;
+        background: var(--dark);
+        color: var(--cream);
+        opacity: 0;
+        visibility: hidden;
+        transition:
+          opacity 0.45s,
+          visibility 0.45s;
+        display: flex;
+        flex-direction: column;
+      }
+      .menu-overlay.open {
+        opacity: 1;
+        visibility: visible;
+      }
+      .mo-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px var(--pad);
+      }
+      .mo-close {
+        width: 48px;
+        height: 48px;
+        border: 1px solid var(--line-dark);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .mo-close:hover {
+        background: var(--cream);
+        color: var(--dark);
+      }
+      .mo-nav {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 0 var(--pad);
+      }
+      .m-link {
+        display: flex;
+        align-items: baseline;
+        gap: 22px;
+        font-family: "Fraunces", serif;
+        font-size: clamp(34px, 7vw, 64px);
+        line-height: 1.15;
+        padding: 9px 0;
+        border-bottom: 1px solid var(--line-dark);
+        transform: translateY(36px);
+        opacity: 0;
+        transition:
+          transform 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+          opacity 0.6s,
+          color 0.3s;
+      }
+      .m-link:hover {
+        color: var(--clay-soft);
+        padding-left: 14px;
+      }
+      .m-link .label {
+        font-size: 12px;
+      }
+      .menu-overlay.open .m-link {
+        transform: none;
+        opacity: 1;
+      }
+      .menu-overlay.open .m-link:nth-child(1) {
+        transition-delay: 0.07s;
+      }
+      .menu-overlay.open .m-link:nth-child(2) {
+        transition-delay: 0.13s;
+      }
+      .menu-overlay.open .m-link:nth-child(3) {
+        transition-delay: 0.19s;
+      }
+      .menu-overlay.open .m-link:nth-child(4) {
+        transition-delay: 0.25s;
+      }
+      .menu-overlay.open .m-link:nth-child(5) {
+        transition-delay: 0.31s;
+      }
+      .menu-overlay.open .m-link:nth-child(6) {
+        transition-delay: 0.37s;
+      }
+      .menu-overlay.open .m-link:nth-child(7) {
+        transition-delay: 0.43s;
+      }
+      .mo-foot {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 40px;
+        padding: 24px var(--pad);
+        font-size: 13px;
+        color: rgba(241, 234, 218, 0.65);
+      }
+
+      /* ================= Hero ================= */
+      .hero {
+        padding-top: 150px;
+        position: relative;
+      }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.85fr);
+        gap: clamp(30px, 4vw, 60px);
+        align-items: start;
+      }
+      .hero-kicker {
+        margin-bottom: 26px;
+        animation: fadeIn 0.9s 0.9s both;
+      }
+      .hero-title {
+        font-size: clamp(44px, 7.2vw, 108px);
+        line-height: 0.98;
+        font-weight: 480;
+      }
+      .hero-title .hl {
+        display: block;
+        overflow: hidden;
+        padding-bottom: 0.06em;
+      }
+      .hero-title .hl-in {
+        display: block;
+        transform: translateY(115%);
+        animation: rise 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .hero-title .hl:nth-child(1) .hl-in {
+        animation-delay: 0.12s;
+      }
+      .hero-title .hl:nth-child(2) .hl-in {
+        animation-delay: 0.24s;
+      }
+      .hero-title .hl:nth-child(3) .hl-in {
+        animation-delay: 0.36s;
+      }
+      @keyframes rise {
+        to {
+          transform: translateY(0);
+        }
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(14px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .hero-status {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        max-width: 520px;
+        margin-top: 34px;
+        animation: fadeIn 1s 1.1s both;
+      }
+      .hero-status .dot {
+        margin-top: 8px;
+        flex: none;
+      }
+      .hero-status p {
+        font-size: 15px;
+        color: var(--ink-soft);
+      }
+      .hero-status p b {
+        color: var(--ink);
+        font-weight: 600;
+      }
+      .hero-ctas {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        margin-top: 30px;
+        animation: fadeIn 1s 1.25s both;
+      }
+      .hero-media {
+        position: relative;
+        animation: fadeIn 1.2s 0.5s both;
+      }
+      .hero-media .main {
+        aspect-ratio: 3/4;
+        overflow: hidden;
+        border-radius: var(--radius);
+        margin-right: calc(var(--pad) * -1);
+      }
+      .hero-media .main img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        clip-path: inset(0 0 100% 0);
+        animation: unveil 1.4s 0.35s cubic-bezier(0.6, 0, 0.2, 1) forwards;
+      }
+      @keyframes unveil {
+        to {
+          clip-path: inset(0 0 0 0);
+        }
+      }
+      .hero-media .small {
+        position: absolute;
+        left: -96px;
+        bottom: -44px;
+        width: 212px;
+        border: 8px solid var(--paper);
+        border-radius: 4px;
+        box-shadow: 0 18px 40px rgba(34, 29, 20, 0.14);
+      }
+      .hero-media .small .slot {
+        aspect-ratio: 1/1;
+        border-radius: 2px;
+      }
+      .hero-cap {
+        font-size: 12px;
+        color: var(--ink-soft);
+        margin-top: 34px;
+        text-align: right;
+      }
+      .hero-stats {
+        margin-top: 110px;
+        border-top: 1px solid var(--line);
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        padding: 30px 0 0;
+      }
+      .stat {
+        padding: 6px 26px 10px;
+        border-left: 1px solid var(--line);
+      }
+      .stat:first-child {
+        border-left: none;
+        padding-left: 0;
+      }
+      .stat .n {
+        font-family: "Fraunces", serif;
+        font-size: clamp(34px, 3.4vw, 50px);
+        line-height: 1.1;
+        font-variant-numeric: tabular-nums;
+      }
+      .stat .label {
+        display: block;
+        margin-top: 4px;
+      }
+      @media (max-width: 1100px) {
+        .hero-media .small {
+          display: none;
+        }
+      }
+      @media (max-width: 920px) {
+        .hero {
+          padding-top: 120px;
+        }
+        .hero-grid {
+          grid-template-columns: 1fr;
+        }
+        .hero-media .main {
+          margin: 0 calc(var(--pad) * -1);
+          aspect-ratio: 4/3;
+        }
+        .hero-stats {
+          grid-template-columns: 1fr 1fr;
+          margin-top: 60px;
+        }
+        .stat {
+          padding: 16px 0 10px 20px;
+        }
+        .stat:nth-child(3) {
+          border-left: none;
+          padding-left: 0;
+        }
+      }
+
+      /* ================= Slots de foto (marcadores) ================= */
+      .slot {
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(135deg, var(--paper-2), #e1d8c4);
+      }
+      .slot img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: relative;
+        z-index: 1;
+      }
+      .slot-ph {
+        position: absolute;
+        inset: 0;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        text-align: center;
+        padding: 14px;
+        border: 1.5px dashed rgba(162, 75, 40, 0.45);
+        background: repeating-linear-gradient(
+          45deg,
+          rgba(162, 75, 40, 0.05) 0 12px,
+          transparent 12px 24px
+        );
+        transition: opacity 0.4s;
+      }
+      .slot-ph .lucide {
+        width: 24px;
+        height: 24px;
+        color: var(--clay);
+      }
+      .slot-ph span {
+        font-size: 12.5px;
+        font-weight: 600;
+        color: var(--ink);
+        line-height: 1.35;
+      }
+      .slot-ph small {
+        font-size: 10px;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+      }
+      .slot.loaded .slot-ph {
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      /* ================= Marquee ================= */
+      .marquee {
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        margin-top: 64px;
+        overflow: hidden;
+        padding: 20px 0;
+      }
+      .mq-track {
+        display: flex;
+        width: max-content;
+        animation: mq 34s linear infinite;
+      }
+      .marquee:hover .mq-track {
+        animation-play-state: paused;
+      }
+      @keyframes mq {
+        to {
+          transform: translateX(-50%);
+        }
+      }
+      .mq-group {
+        display: flex;
+        align-items: center;
+        gap: 52px;
+        padding-right: 52px;
+      }
+      .mq-item {
+        font-family: "Fraunces", serif;
+        font-style: italic;
+        font-size: clamp(19px, 2.4vw, 28px);
+        white-space: nowrap;
+      }
+      .mq-ast {
+        width: 15px;
+        height: 15px;
+        color: var(--clay);
+        flex: none;
+      }
+
+      /* ================= Cabeceras de sección ================= */
+      .sec-head {
+        margin-bottom: clamp(36px, 5vw, 64px);
+      }
+      .sec-meta {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 14px;
+        margin-bottom: 30px;
+      }
+      .sec-title {
+        font-size: clamp(38px, 4.8vw, 68px);
+        line-height: 1.04;
+        max-width: 20ch;
+      }
+      .sec-title em {
+        font-weight: 420;
+      }
+      .sec-sub {
+        margin-top: 18px;
+        max-width: 48ch;
+        color: var(--ink-soft);
+        font-size: 16px;
+        margin-left: auto;
+      }
+      .dark .sec-meta {
+        border-bottom-color: var(--line-dark);
+      }
+      .dark .sec-sub {
+        color: rgba(241, 234, 218, 0.72);
+      }
+      .reveal {
+        opacity: 0;
+        transform: translateY(26px);
+        transition:
+          opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+          transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .reveal.in {
+        opacity: 1;
+        transform: none;
+      }
+
+      /* ================= (01) El hotel ================= */
+      #hotel {
+        padding: clamp(70px, 9vw, 130px) 0 0;
+      }
+      .place-lead {
+        font-family: "Fraunces", serif;
+        font-size: clamp(22px, 2.4vw, 30px);
+        line-height: 1.45;
+        max-width: 36ch;
+        font-weight: 420;
+      }
+      .place-cols {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: clamp(28px, 4vw, 60px);
+        margin-top: 34px;
+        max-width: 920px;
+      }
+      .place-cols p {
+        color: var(--ink-soft);
+        font-size: 16px;
+      }
+      .place-cols p b {
+        color: var(--ink);
+        font-weight: 600;
+      }
+      .place-pano {
+        margin-top: clamp(40px, 5vw, 70px);
+      }
+      .place-pano figure {
+        overflow: hidden;
+        border-radius: var(--radius);
+        cursor: zoom-in;
+      }
+      .place-pano .slot {
+        width: 100%;
+        aspect-ratio: 16/7;
+        transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .place-pano:hover .slot {
+        transform: scale(1.025);
+      }
+      .place-pano figcaption {
+        font-size: 12px;
+        color: var(--ink-soft);
+        margin-top: 10px;
+      }
+      .place-data {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        border-top: 1px solid var(--line);
+        margin-top: clamp(44px, 5vw, 72px);
+      }
+      .pd {
+        padding: 20px 24px;
+        border-left: 1px solid var(--line);
+      }
+      .pd:first-child {
+        border-left: none;
+        padding-left: 0;
+      }
+      .pd b {
+        display: block;
+        font-family: "Fraunces", serif;
+        font-weight: 500;
+        font-size: 23px;
+      }
+      .pd span {
+        font-size: 11px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+      }
+      .gal-title {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 14px;
+        margin: clamp(40px, 5vw, 60px) 0 16px;
+      }
+      .gal-title h3 {
+        font-size: 23px;
+      }
+      .gal-title .hint {
+        font-size: 12px;
+        color: var(--ink-soft);
+      }
+      @media (max-width: 760px) {
+        .place-cols {
+          grid-template-columns: 1fr;
+        }
+        .place-data {
+          grid-template-columns: 1fr 1fr;
+        }
+        .pd:nth-child(3) {
+          border-left: none;
+          padding-left: 0;
+        }
+        .place-pano .slot {
+          aspect-ratio: 4/3;
+        }
+      }
+
+      /* strips de galería (arrastrables) */
+      .strip {
+        display: flex;
+        gap: 22px;
+        overflow-x: auto;
+        padding: 10px var(--pad) 14px;
+        margin: 0 calc(var(--pad) * -1);
+        cursor: grab;
+        scrollbar-width: none;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+      .strip::-webkit-scrollbar {
+        display: none;
+      }
+      .strip.dragging {
+        cursor: grabbing;
+      }
+      .gcard {
+        flex: 0 0 262px;
+      }
+      .gcard .slot {
+        aspect-ratio: 4/3;
+        border-radius: 8px;
+        cursor: zoom-in;
+        transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .gcard:hover .slot {
+        transform: scale(1.02);
+      }
+      .gcard p {
+        font-size: 12.5px;
+        color: var(--ink-soft);
+        margin-top: 10px;
+        font-weight: 500;
+      }
+
+      /* ================= (02) Habitaciones ================= */
+      #habitaciones {
+        padding: clamp(90px, 11vw, 150px) 0 0;
+      }
+      .rooms {
+        list-style: none;
+        border-top: 1px solid var(--line);
+      }
+      .room-row {
+        display: grid;
+        grid-template-columns: 64px 1fr auto auto 44px;
+        gap: 22px;
+        align-items: center;
+        padding: 26px 14px;
+        border-bottom: 1px solid var(--line);
+        cursor: pointer;
+        transition:
+          background 0.35s,
+          padding 0.35s;
+      }
+      .room-row:hover,
+      .room-row:focus-visible {
+        background: var(--paper-2);
+        padding-left: 26px;
+      }
+      .r-num {
+        font-size: 13px;
+        color: var(--ink-soft);
+        font-variant-numeric: tabular-nums;
+        transition: color 0.3s;
+      }
+      .room-row:hover .r-num {
+        color: var(--clay);
+      }
+      .r-name {
+        font-size: clamp(26px, 3vw, 40px);
+        font-weight: 480;
+        line-height: 1.1;
+      }
+      .r-specs {
+        font-size: 13px;
+        color: var(--ink-soft);
+        white-space: nowrap;
+      }
+      .r-price {
+        font-size: 14px;
+        color: var(--ink-soft);
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+      .r-price b {
+        color: var(--ink);
+        font-weight: 600;
+        font-size: 17px;
+      }
+      .r-arrow {
+        width: 44px;
+        height: 44px;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition:
+          background 0.3s,
+          border-color 0.3s;
+      }
+      .r-arrow .lucide {
+        width: 17px;
+        height: 17px;
+        transition: transform 0.35s;
+      }
+      .room-row:hover .r-arrow {
+        background: var(--ink);
+        border-color: var(--ink);
+        color: var(--paper);
+      }
+      .room-row:hover .r-arrow .lucide {
+        transform: rotate(45deg);
+      }
+      .rooms-note {
+        margin-top: 16px;
+        font-size: 13px;
+        color: var(--ink-soft);
+      }
+      @media (max-width: 820px) {
+        .room-row {
+          grid-template-columns: 44px 1fr 44px;
+          grid-template-rows: auto auto;
+          row-gap: 6px;
+        }
+        .r-name {
+          grid-column: 2;
+        }
+        .r-arrow {
+          grid-row: 1/3;
+        }
+        .r-specs {
+          grid-column: 2;
+          white-space: normal;
+        }
+        .r-price {
+          grid-column: 2;
+        }
+      }
+      /* imagen que sigue al cursor */
+      .room-follower {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 300px;
+        aspect-ratio: 3/4;
+        z-index: 60;
+        pointer-events: none;
+        border-radius: 8px;
+        overflow: hidden;
+        opacity: 0;
+        transform: scale(0.85);
+        transition:
+          opacity 0.35s,
+          transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+        box-shadow: 0 24px 60px rgba(25, 21, 16, 0.3);
+      }
+      .room-follower img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .room-follower.on {
+        opacity: 1;
+        transform: scale(1);
+      }
+      /* tabla comparativa */
+      .comp-wrap {
+        margin-top: clamp(36px, 5vw, 60px);
+        overflow-x: auto;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--paper-2);
+      }
+      .comp {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 640px;
+      }
+      .comp th,
+      .comp td {
+        padding: 13px 18px;
+        border-bottom: 1px dashed var(--line);
+        font-size: 13.5px;
+        text-align: left;
+        vertical-align: middle;
+      }
+      .comp thead th {
+        font-family: "Fraunces", serif;
+        font-size: 18px;
+        font-weight: 500;
+        color: var(--ink);
+        border-bottom: 1px solid var(--line);
+      }
+      .comp tbody th {
+        font-weight: 500;
+        color: var(--ink-soft);
+        width: 24%;
+      }
+      .comp td {
+        color: var(--ink);
+      }
+      .comp .lucide {
+        width: 15px;
+        height: 15px;
+        color: var(--clay);
+        vertical-align: middle;
+      }
+      .comp td.dim {
+        color: var(--ink-soft);
+      }
+      .comp-note {
+        font-size: 12px;
+        color: var(--ink-soft);
+        padding: 12px 18px;
+      }
+
+      /* ================= Modal de habitación ================= */
+      .room-modal {
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        display: flex;
+        justify-content: flex-end;
+        visibility: hidden;
+      }
+      .room-modal.open {
+        visibility: visible;
+      }
+      .room-backdrop {
+        position: absolute;
+        inset: 0;
+        background: rgba(25, 21, 16, 0.5);
+        backdrop-filter: blur(4px);
+        opacity: 0;
+        transition: opacity 0.4s;
+      }
+      .room-modal.open .room-backdrop {
+        opacity: 1;
+      }
+      .room-panel {
+        position: relative;
+        width: min(600px, 100%);
+        height: 100%;
+        background: var(--paper);
+        overflow-y: auto;
+        transform: translateX(102%);
+        transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .room-modal.open .room-panel {
+        transform: none;
+      }
+      .room-close {
+        position: absolute;
+        top: 18px;
+        right: 18px;
+        z-index: 5;
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        background: var(--paper);
+        border: 1px solid var(--line);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .room-close:hover {
+        background: var(--ink);
+        color: var(--paper);
+      }
+      .room-media {
+        display: grid;
+        gap: 2px;
+        cursor: zoom-in;
+      }
+      .room-media .slot {
+        aspect-ratio: 16/10;
+      }
+      .room-media .slot:last-child {
+        aspect-ratio: 16/8;
+      }
+      .room-media-hint {
+        font-size: 11.5px;
+        color: var(--ink-soft);
+        padding: 10px clamp(22px, 4vw, 44px) 0;
+      }
+      .room-body {
+        padding: 26px clamp(22px, 4vw, 44px) 44px;
+      }
+      .rm-name {
+        font-size: clamp(30px, 5vw, 42px);
+        margin-top: 8px;
+      }
+      .rm-view {
+        font-size: 13px;
+        color: var(--clay);
+        margin-top: 4px;
+        font-weight: 600;
+      }
+      .rm-desc {
+        margin-top: 20px;
+        color: var(--ink-soft);
+        font-size: 15.5px;
+      }
+      .rm-amen {
+        list-style: none;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin-top: 26px;
+        border-top: 1px solid var(--line);
+        padding-top: 24px;
+      }
+      .rm-amen li {
+        display: flex;
+        gap: 11px;
+        align-items: center;
+        font-size: 14px;
+      }
+      .rm-amen .lucide {
+        width: 17px;
+        height: 17px;
+        color: var(--clay);
+      }
+      .rm-specs {
+        margin-top: 24px;
+        font-size: 13px;
+        color: var(--ink-soft);
+        border-top: 1px solid var(--line);
+        padding-top: 18px;
+        line-height: 1.6;
+      }
+      .rates {
+        width: 100%;
+        margin-top: 20px;
+        border-top: 1px solid var(--line);
+        border-collapse: collapse;
+      }
+      .rates caption {
+        text-align: left;
+        font-size: 10.5px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        font-weight: 600;
+        color: var(--ink-soft);
+        padding: 14px 0 4px;
+      }
+      .rates th {
+        text-align: left;
+        font-size: 13.5px;
+        font-weight: 500;
+        color: var(--ink-soft);
+        padding: 9px 0;
+        border-bottom: 1px dashed var(--line);
+      }
+      .rates td {
+        text-align: right;
+        font-family: "Fraunces", serif;
+        font-size: 17px;
+        font-weight: 500;
+        color: var(--ink);
+        padding: 9px 0;
+        border-bottom: 1px dashed var(--line);
+        font-variant-numeric: tabular-nums;
+      }
+      .rm-foot {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 18px;
+        margin-top: 30px;
+        border-top: 1px solid var(--line);
+        padding-top: 26px;
+        flex-wrap: wrap;
+      }
+      .rm-price .label {
+        display: block;
+        margin-bottom: 4px;
+      }
+      .rm-price b {
+        font-family: "Fraunces", serif;
+        font-size: 30px;
+        font-weight: 500;
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* ================= Dark (Beneficios) ================= */
+      .dark {
+        background: var(--dark);
+        color: var(--cream);
+      }
+      #beneficios {
+        margin-top: clamp(90px, 11vw, 150px);
+        padding: clamp(70px, 9vw, 120px) 0;
+      }
+      .ben-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+      @media (max-width: 860px) {
+        .ben-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .ben {
+        background: rgba(241, 234, 218, 0.05);
+        border: 1px solid var(--line-dark);
+        border-radius: 14px;
+        padding: clamp(22px, 3vw, 32px);
+        transition:
+          border-color 0.3s,
+          transform 0.3s;
+      }
+      .ben:hover {
+        border-color: rgba(201, 143, 95, 0.5);
+        transform: translateY(-3px);
+      }
+      .ben h3 {
+        font-size: 23px;
+      }
+      .ben .sub {
+        font-size: 13.5px;
+        color: rgba(241, 234, 218, 0.65);
+        margin-top: 6px;
+      }
+      .ben-featured {
+        grid-column: 1/-1;
+        background: linear-gradient(
+          120deg,
+          rgba(201, 143, 95, 0.1),
+          rgba(241, 234, 218, 0.03)
+        );
+        border-color: rgba(201, 143, 95, 0.5);
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: clamp(20px, 3vw, 44px);
+        align-items: center;
+      }
+      @media (max-width: 860px) {
+        .ben-featured {
+          grid-template-columns: 1fr;
+        }
+      }
+      /* dorado mínimo: insignia de Financiamiento */
+      .fin-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 11px;
+        background: var(--gold);
+        color: var(--dark);
+        border-radius: 999px;
+        padding: 9px 20px;
+        font-weight: 700;
+        font-size: 12.5px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        margin-bottom: 18px;
+      }
+      .fin-badge .lucide {
+        width: 17px;
+        height: 17px;
+      }
+      .fin-steps {
+        list-style: none;
+        margin-top: 16px;
+      }
+      .fin-steps li {
+        display: flex;
+        gap: 14px;
+        padding: 12px 0;
+        border-top: 1px solid var(--line-dark);
+        align-items: flex-start;
+        font-size: 14px;
+        color: rgba(241, 234, 218, 0.85);
+      }
+      .fin-steps b {
+        color: var(--cream);
+      }
+      .fin-steps .n {
+        font-family: "Fraunces", serif;
+        font-style: italic;
+        color: var(--clay-soft);
+        font-size: 20px;
+        flex: none;
+        width: 24px;
+      }
+      .fin-logo {
+        border: 1px solid var(--line-dark);
+        border-radius: 12px;
+        background: rgba(241, 234, 218, 0.04);
+        padding: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 140px;
+        max-width: 460px;
+        margin-inline: auto;
+      }
+      .fin-logo img {
+        max-height: 190px;
+        width: auto;
+        max-width: 100%;
+        object-fit: contain;
+      }
+      .ben-act {
+        margin-top: 20px;
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .cash-nums {
+        display: flex;
+        gap: 14px;
+        margin-top: 18px;
+        flex-wrap: wrap;
+      }
+      .cash-box {
+        flex: 1;
+        min-width: 130px;
+        border: 1px solid var(--line-dark);
+        border-radius: 12px;
+        padding: 16px 18px;
+        text-align: center;
+      }
+      .cash-box b {
+        font-family: "Fraunces", serif;
+        font-size: clamp(32px, 3.6vw, 44px);
+        color: var(--gold);
+        display: block;
+        line-height: 1.1;
+      }
+      .cash-box span {
+        font-size: 12px;
+        color: rgba(241, 234, 218, 0.7);
+      }
+      .menu-day {
+        margin-top: 20px;
+        border-top: 1px solid var(--line-dark);
+      }
+      .md-row {
+        display: grid;
+        grid-template-columns: 40px 1fr auto;
+        gap: 16px;
+        padding: 15px 0;
+        border-bottom: 1px solid var(--line-dark);
+        align-items: baseline;
+      }
+      .md-course {
+        font-size: 11px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--clay-soft);
+        font-variant-numeric: tabular-nums;
+      }
+      .md-dish {
+        font-family: "Fraunces", serif;
+        font-size: 20px;
+        font-weight: 420;
+        line-height: 1.3;
+      }
+      .md-price {
+        font-size: 13px;
+        color: rgba(241, 234, 218, 0.7);
+        text-align: right;
+      }
+      .rest-note {
+        font-size: 12.5px;
+        color: rgba(241, 234, 218, 0.55);
+        margin-top: 14px;
+      }
+      .ben-wide {
+        grid-column: 1/-1;
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: space-between;
+      }
+      .ben-wide .row {
+        display: flex;
+        gap: 18px;
+        align-items: center;
+      }
+      .ben-ico {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        background: rgba(201, 143, 95, 0.14);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--clay-soft);
+        flex: none;
+      }
+      .ben-ico .lucide {
+        width: 22px;
+        height: 22px;
+      }
+
+      /* ================= (04) Chajarí (carrusel) ================= */
+      #chajari {
+        padding: clamp(90px, 11vw, 150px) 0 0;
+      }
+      .sec-head-row {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      .exp-arrows {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 6px;
+      }
+      .exp-arrows button {
+        width: 52px;
+        height: 52px;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition:
+          background 0.3s,
+          color 0.3s;
+      }
+      .exp-arrows button:hover {
+        background: var(--ink);
+        color: var(--paper);
+      }
+      .exp-arrows .lucide {
+        width: 19px;
+        height: 19px;
+      }
+      .exp-track {
+        display: flex;
+        gap: 26px;
+        overflow-x: auto;
+        padding: 10px var(--pad) 8px;
+        cursor: grab;
+        scrollbar-width: none;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+      .exp-track::-webkit-scrollbar {
+        display: none;
+      }
+      .exp-track.dragging {
+        cursor: grabbing;
+      }
+      .exp {
+        flex: 0 0 var(--w, 360px);
+      }
+      .exp .slot {
+        aspect-ratio: var(--ar, 4/5);
+        border-radius: var(--radius);
+        cursor: zoom-in;
+        transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      .exp:hover .slot {
+        transform: scale(1.02);
+      }
+      .exp-meta {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 14px;
+        margin-top: 16px;
+        border-top: 1px solid var(--line);
+        padding-top: 14px;
+      }
+      .exp-meta h3 {
+        font-size: 22px;
+        font-weight: 500;
+      }
+      .exp-meta p {
+        font-size: 13px;
+        color: var(--ink-soft);
+        margin-top: 4px;
+      }
+      .exp-tags {
+        display: flex;
+        gap: 8px;
+        flex: none;
+      }
+      .exp-tags span {
+        font-size: 11.5px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 6px 12px;
+        white-space: nowrap;
+        font-weight: 600;
+      }
+      .town-note {
+        margin-top: 18px;
+        font-size: 13px;
+        color: var(--ink-soft);
+      }
+
+      /* ================= (05) Simulador ================= */
+      #estadia {
+        padding: clamp(90px, 11vw, 150px) 0 0;
+      }
+      .booking {
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        background: var(--paper-2);
+        padding: clamp(24px, 4vw, 54px);
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: clamp(28px, 4vw, 56px);
+      }
+      @media (max-width: 960px) {
+        .booking {
+          grid-template-columns: 1fr;
+        }
+      }
+      .b-title {
+        font-size: 13px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+        margin-bottom: 18px;
+        font-weight: 600;
+      }
+      .room-radios {
+        border-top: 1px solid var(--line);
+      }
+      .rr {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 15px 6px;
+        border-bottom: 1px solid var(--line);
+        cursor: pointer;
+        transition: background 0.3s;
+        border-radius: 4px;
+        position: relative;
+      }
+      .rr:hover {
+        background: rgba(34, 29, 20, 0.05);
+      }
+      .rr input {
+        position: absolute;
+        opacity: 0;
+        pointer-events: none;
+      }
+      .rr-name {
+        font-family: "Fraunces", serif;
+        font-size: 19px;
+        flex: 1;
+      }
+      .rr-price {
+        font-size: 14px;
+        color: var(--ink-soft);
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+      .rr-dot {
+        width: 18px;
+        height: 18px;
+        border: 1.5px solid var(--ink-soft);
+        border-radius: 50%;
+        flex: none;
+        position: relative;
+        transition: border-color 0.3s;
+      }
+      .rr input:checked ~ .rr-dot {
+        border-color: var(--clay);
+      }
+      .rr input:checked ~ .rr-dot::after {
+        content: "";
+        position: absolute;
+        inset: 3px;
+        border-radius: 50%;
+        background: var(--clay);
+      }
+      .rr:has(input:checked) {
+        background: rgba(162, 75, 40, 0.07);
+      }
+      .b-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr auto;
+        gap: 16px;
+        margin-top: 34px;
+        align-items: end;
+      }
+      .b-field label {
+        display: block;
+        font-size: 11px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+        margin-bottom: 8px;
+        font-weight: 600;
+      }
+      .b-field input[type="date"] {
+        width: 100%;
+        padding: 13px 14px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--paper);
+        font: 500 15px "Instrument Sans";
+        color: var(--ink);
+        font-variant-numeric: tabular-nums;
+      }
+      .b-field input:focus {
+        outline: none;
+        border-color: var(--ink);
+      }
+      .stepper {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: var(--paper);
+        padding: 4px;
+      }
+      .stepper button {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition:
+          background 0.25s,
+          color 0.25s;
+      }
+      .stepper button:hover:not(:disabled) {
+        background: var(--ink);
+        color: var(--paper);
+      }
+      .stepper button:disabled {
+        opacity: 0.35;
+        cursor: not-allowed;
+      }
+      .stepper .lucide {
+        width: 15px;
+        height: 15px;
+      }
+      .stepper .g-num {
+        min-width: 34px;
+        text-align: center;
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+      }
+      .mod-label {
+        margin-top: 26px;
+      }
+      .mod-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 9px;
+      }
+      .mod-chip {
+        padding: 11px 20px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 600;
+        transition: all 0.3s;
+        color: var(--ink);
+        background: var(--paper);
+      }
+      .mod-chip:hover {
+        border-color: var(--ink);
+      }
+      .mod-chip.active {
+        background: var(--ink);
+        color: var(--paper);
+        border-color: var(--ink);
+      }
+      .b-hint {
+        font-size: 12.5px;
+        color: var(--ink-soft);
+        margin-top: 14px;
+      }
+      .b-error {
+        color: var(--clay);
+        font-size: 14px;
+        font-weight: 500;
+        min-height: 22px;
+        margin-top: 14px;
+      }
+      .b-submit {
+        width: 100%;
+        justify-content: center;
+        margin-top: 8px;
+        padding: 18px;
+      }
+      .b-fine {
+        font-size: 12.5px;
+        color: var(--ink-soft);
+        margin-top: 14px;
+        line-height: 1.5;
+      }
+      .quote {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 26px;
+        align-self: start;
+        position: sticky;
+        top: 110px;
+      }
+      .quote.shake {
+        animation: shake 0.4s;
+      }
+      @keyframes shake {
+        0%,
+        100% {
+          transform: none;
+        }
+        25% {
+          transform: translateX(-6px);
+        }
+        75% {
+          transform: translateX(6px);
+        }
+      }
+      .q-rows {
+        display: flex;
+        flex-direction: column;
+      }
+      .q-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 14px;
+        padding: 11px 0;
+        border-bottom: 1px dashed var(--line);
+        font-size: 14.5px;
+        font-variant-numeric: tabular-nums;
+        color: var(--ink-soft);
+      }
+      .q-row span:last-child {
+        color: var(--ink);
+        font-weight: 500;
+      }
+      .q-row.disc span:last-child {
+        color: var(--clay);
+      }
+      .q-total {
+        display: flex;
+        justify-content: space-between;
+        padding-top: 18px;
+        font-family: "Fraunces", serif;
+        font-size: 21px;
+      }
+      .q-total span:last-child {
+        font-weight: 600;
+      }
+      .q-sena {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        margin-top: 14px;
+        background: rgba(162, 75, 40, 0.08);
+        border: 1px dashed rgba(162, 75, 40, 0.4);
+        border-radius: 10px;
+        padding: 12px 16px;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--ink);
+        font-variant-numeric: tabular-nums;
+      }
+      .q-hint {
+        font-size: 12.5px;
+        color: var(--ink-soft);
+        margin-top: 14px;
+        line-height: 1.55;
+      }
+      .q-empty {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        color: var(--ink-soft);
+        font-size: 14.5px;
+        padding: 14px 0;
+      }
+      .q-empty .lucide {
+        width: 18px;
+        height: 18px;
+        color: var(--clay);
+      }
+
+      /* ================= (06) Ubicación ================= */
+      #ubicacion {
+        padding: clamp(90px, 11vw, 150px) 0 0;
+      }
+      .ub-grid {
+        display: grid;
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 26px;
+        align-items: stretch;
+      }
+      @media (max-width: 900px) {
+        .ub-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .ub-card {
+        background: var(--paper-2);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: clamp(24px, 3vw, 36px);
+        display: flex;
+        flex-direction: column;
+      }
+      .ub-card h3 {
+        font-size: clamp(26px, 3vw, 36px);
+        line-height: 1.15;
+      }
+      .ub-addr {
+        display: flex;
+        gap: 12px;
+        margin-top: 18px;
+        align-items: flex-start;
+        font-size: 15px;
+        color: var(--ink-soft);
+      }
+      .ub-addr .lucide {
+        width: 19px;
+        height: 19px;
+        color: var(--clay);
+        margin-top: 3px;
+      }
+      .ub-addr a {
+        border-bottom: 1px solid var(--line);
+        color: var(--ink);
+      }
+      .tel-num {
+        white-space: nowrap;
+      }
+      .ub-acts {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: auto;
+        padding-top: 26px;
+      }
+      .ub-card .mini {
+        font-size: 13px;
+        color: var(--ink-soft);
+        margin-top: 16px;
+      }
+      .map-wrap {
+        border-radius: 14px;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        min-height: 380px;
+        position: relative;
+        background: var(--paper-2);
+      }
+      .map-wrap iframe {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+
+      /* ================= (07) Consulta ================= */
+      #consulta {
+        padding: clamp(90px, 11vw, 150px) 0;
+      }
+      .ct-grid {
+        display: grid;
+        grid-template-columns: 1.25fr 0.75fr;
+        gap: 26px;
+        align-items: start;
+      }
+      @media (max-width: 980px) {
+        .ct-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .form-card {
+        background: var(--paper-2);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: clamp(22px, 3.5vw, 44px);
+      }
+      .form-card.shake {
+        animation: shake 0.4s;
+      }
+      .f-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+      .f-grid .full {
+        grid-column: 1/-1;
+      }
+      @media (max-width: 640px) {
+        .f-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .field label {
+        display: block;
+        font-size: 11px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        font-weight: 600;
+        color: var(--ink-soft);
+        margin-bottom: 7px;
+      }
+      .field input,
+      .field select,
+      .field textarea {
+        width: 100%;
+        padding: 12px 14px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--paper);
+        font: 500 14.5px "Instrument Sans";
+        color: var(--ink);
+      }
+      .field input:focus,
+      .field select:focus,
+      .field textarea:focus {
+        outline: none;
+        border-color: var(--ink);
+      }
+      textarea {
+        resize: vertical;
+        min-height: 110px;
+      }
+      .f-acts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 11px;
+        margin-top: 22px;
+      }
+      .f-acts .btn {
+        padding: 13px 22px;
+        font-size: 13.5px;
+      }
+      .f-alt {
+        font-size: 12.5px;
+        color: var(--ink-soft);
+        margin-top: 14px;
+      }
+      .poli-card {
+        background: var(--dark);
+        color: var(--cream);
+        border-radius: 18px;
+        padding: clamp(22px, 3vw, 34px);
+        position: sticky;
+        top: 110px;
+      }
+      .poli-card h3 {
+        font-size: 24px;
+      }
+      .poli-block {
+        margin-top: 20px;
+      }
+      .poli-block .tt {
+        font-size: 11px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        font-weight: 600;
+        color: var(--clay-soft);
+        margin-bottom: 6px;
+      }
+      .poli-row {
+        display: flex;
+        gap: 13px;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--line-dark);
+        align-items: flex-start;
+        font-size: 13.5px;
+        color: rgba(241, 234, 218, 0.85);
+      }
+      .poli-row .lucide {
+        width: 17px;
+        height: 17px;
+        color: var(--clay-soft);
+        margin-top: 2px;
+      }
+      .poli-row b {
+        color: var(--cream);
+      }
+      .cancel {
+        list-style: none;
+        margin-top: 6px;
+      }
+      .cancel li {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 13px;
+        padding: 8px 0;
+        border-bottom: 1px dashed var(--line-dark);
+        color: rgba(241, 234, 218, 0.8);
+      }
+      .cancel b {
+        color: var(--clay-soft);
+        white-space: nowrap;
+        font-variant-numeric: tabular-nums;
+      }
+      .poli-fine {
+        font-size: 11.5px;
+        color: rgba(241, 234, 218, 0.55);
+        margin-top: 10px;
+        line-height: 1.5;
+      }
+
+      /* ================= Ticket de confirmación ================= */
+      .ticket {
+        animation: ticketIn 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      @keyframes ticketIn {
+        from {
+          opacity: 0;
+          transform: translateY(24px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .t-band {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border: 1px solid var(--ink);
+        border-bottom: none;
+        border-radius: 14px 14px 0 0;
+        padding: 16px 24px;
+        background: var(--ink);
+        color: var(--paper);
+      }
+      .t-band .label {
+        color: var(--clay-soft);
+      }
+      .t-ref {
+        font-variant-numeric: tabular-nums;
+        letter-spacing: 0.12em;
+        font-weight: 600;
+      }
+      .t-body {
+        border: 1px solid var(--ink);
+        border-radius: 0 0 14px 14px;
+        border-top-style: dashed;
+        padding: 28px 24px;
+        background: var(--paper);
+      }
+      .t-body h3 {
+        font-size: clamp(24px, 3vw, 32px);
+      }
+      .t-dl {
+        margin-top: 22px;
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 10px 26px;
+        font-size: 14.5px;
+      }
+      .t-dl dt {
+        color: var(--ink-soft);
+      }
+      .t-dl dd {
+        font-weight: 500;
+        font-variant-numeric: tabular-nums;
+        text-align: right;
+      }
+      .t-note {
+        font-size: 13px;
+        color: var(--ink-soft);
+        margin-top: 22px;
+        border-top: 1px dashed var(--line);
+        padding-top: 18px;
+        line-height: 1.55;
+      }
+      .t-actions {
+        margin-top: 22px;
+        display: flex;
+        gap: 11px;
+        flex-wrap: wrap;
+      }
+
+      /* ================= Cierre ================= */
+      .final {
+        padding: clamp(100px, 13vw, 180px) 0;
+        text-align: center;
+      }
+      .final-kicker {
+        font-size: 12px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+      }
+      .final-title {
+        font-size: clamp(56px, 10vw, 150px);
+        line-height: 1;
+        font-weight: 460;
+        margin: 18px 0 36px;
+      }
+      .final-ctas {
+        display: flex;
+        gap: 14px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .final-social {
+        margin-top: 26px;
+        font-size: 13px;
+        color: var(--ink-soft);
+        display: flex;
+        gap: 8px;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .final-social a {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 2px;
+      }
+      .final-social a:hover {
+        color: var(--clay);
+        border-color: var(--clay);
+      }
+      .final-social .lucide {
+        width: 14px;
+        height: 14px;
+      }
+
+      /* ================= Footer ================= */
+      footer {
+        background: var(--dark);
+        color: var(--cream);
+      }
+      .foot-grid {
+        display: grid;
+        grid-template-columns: 1.4fr 1fr 1fr 1fr;
+        gap: clamp(28px, 4vw, 56px);
+        padding: clamp(56px, 7vw, 90px) 0 50px;
+      }
+      @media (max-width: 880px) {
+        .foot-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (max-width: 540px) {
+        .foot-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .foot-brand p {
+        color: rgba(241, 234, 218, 0.6);
+        font-size: 14px;
+        max-width: 30ch;
+        margin-top: 16px;
+      }
+      .f-head {
+        font-size: 10.5px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--clay-soft);
+        margin-bottom: 14px;
+        font-weight: 600;
+      }
+      .f-col a,
+      .f-col p {
+        display: block;
+        font-size: 14px;
+        color: rgba(241, 234, 218, 0.78);
+        padding: 5px 0;
+        transition: color 0.25s;
+      }
+      .f-col a:hover {
+        color: var(--clay-soft);
+      }
+      .f-social {
+        display: flex;
+        gap: 9px;
+        margin-top: 6px;
+      }
+      .f-social a {
+        width: 38px;
+        height: 38px;
+        border: 1px solid var(--line-dark);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .f-social a:hover {
+        background: var(--cream);
+        color: var(--dark);
+        border-color: var(--cream);
+      }
+      .f-social .lucide {
+        width: 16px;
+        height: 16px;
+      }
+      .f-now .big {
+        font-family: "Fraunces", serif;
+        font-size: 34px;
+        font-variant-numeric: tabular-nums;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .f-now .big .dot {
+        background: var(--clay-soft);
+      }
+      .f-now .ph {
+        font-size: 13.5px;
+        color: rgba(241, 234, 218, 0.65);
+        margin-top: 8px;
+        max-width: 26ch;
+      }
+      .foot-bottom {
+        border-top: 1px solid var(--line-dark);
+        padding: 22px 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 34px;
+        justify-content: space-between;
+        font-size: 12.5px;
+        color: rgba(241, 234, 218, 0.5);
+      }
+
+      /* ================= Lightbox ================= */
+      .lb {
+        position: fixed;
+        inset: 0;
+        z-index: 1200;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        visibility: hidden;
+        opacity: 0;
+        transition:
+          opacity 0.35s,
+          visibility 0.35s;
+      }
+      .lb.open {
+        visibility: visible;
+        opacity: 1;
+      }
+      .lb-back {
+        position: absolute;
+        inset: 0;
+        background: rgba(25, 21, 16, 0.9);
+        backdrop-filter: blur(6px);
+      }
+      .lb-fig {
+        position: relative;
+        z-index: 2;
+        width: min(1000px, 92vw);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .lb-stage {
+        width: 100%;
+        aspect-ratio: 16/10;
+        background: var(--dark);
+        border-radius: 12px;
+        overflow: hidden;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .lb-stage img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .lb-ph {
+        position: absolute;
+        inset: 0;
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        color: var(--cream);
+      }
+      .lb-ph.on {
+        display: flex;
+      }
+      .lb-ph .lucide {
+        width: 34px;
+        height: 34px;
+        color: var(--clay-soft);
+      }
+      .lb-ph span {
+        font-weight: 600;
+      }
+      .lb-ph small {
+        color: rgba(241, 234, 218, 0.6);
+        font-size: 12px;
+      }
+      .lb-cap {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        width: 100%;
+        margin-top: 14px;
+        color: var(--cream);
+        font-size: 14px;
+        font-weight: 500;
+      }
+      .lb-cap span:last-child {
+        color: rgba(241, 234, 218, 0.55);
+        font-variant-numeric: tabular-nums;
+      }
+      .lb-btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        background: rgba(241, 234, 218, 0.1);
+        border: 1px solid var(--line-dark);
+        color: var(--cream);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: background 0.3s;
+      }
+      .lb-btn:hover {
+        background: var(--clay);
+        border-color: var(--clay);
+      }
+      .lb-btn .lucide {
+        width: 19px;
+        height: 19px;
+      }
+      .lb-prev {
+        left: -8px;
+      }
+      .lb-next {
+        right: -8px;
+      }
+      @media (max-width: 640px) {
+        .lb-prev {
+          left: 6px;
+        }
+        .lb-next {
+          right: 6px;
+        }
+      }
+      .lb-close {
+        position: absolute;
+        top: -54px;
+        right: 0;
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        border: 1px solid var(--line-dark);
+        background: rgba(241, 234, 218, 0.1);
+        color: var(--cream);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .lb-close:hover {
+        background: var(--clay);
+        border-color: var(--clay);
+      }
+      .lb-close .lucide {
+        width: 18px;
+        height: 18px;
+      }
+
+      /* ================= WhatsApp flotante ================= */
+      .wa-float {
+        position: fixed;
+        right: 18px;
+        bottom: 18px;
+        z-index: 800;
+        width: 58px;
+        height: 58px;
+        border-radius: 50%;
+        background: #1fa855;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 12px 30px rgba(25, 21, 16, 0.35);
+        transition: transform 0.3s;
+      }
+      .wa-float:hover {
+        transform: scale(1.07);
+      }
+      .wa-float svg {
+        width: 30px;
+        height: 30px;
+        fill: #fff;
+      }
+      .wa-float::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 50%;
+        border: 2px solid #1fa855;
+        animation: ping 2.2s ease-out infinite;
+      }
+      @keyframes ping {
+        0% {
+          transform: scale(1);
+          opacity: 0.7;
+        }
+        80%,
+        100% {
+          transform: scale(1.55);
+          opacity: 0;
+        }
+      }
+      .wa-tip {
+        position: fixed;
+        right: 86px;
+        bottom: 32px;
+        z-index: 800;
+        background: var(--dark);
+        color: var(--cream);
+        font-size: 12.5px;
+        font-weight: 600;
+        padding: 9px 16px;
+        border-radius: 999px;
+        opacity: 0;
+        transform: translateX(8px);
+        transition:
+          opacity 0.3s,
+          transform 0.3s;
+        pointer-events: none;
+      }
+      .wa-tip.show {
+        opacity: 1;
+        transform: none;
+      }
+
+      /* ================= Toasts ================= */
+      .toast-wrap {
+        position: fixed;
+        bottom: 90px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 2000;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        width: max-content;
+        max-width: 92vw;
+      }
+      .toast {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        background: var(--dark);
+        color: var(--cream);
+        padding: 14px 22px;
+        border-radius: 999px;
+        font-size: 14px;
+        font-weight: 500;
+        box-shadow: 0 16px 44px rgba(25, 21, 16, 0.35);
+        opacity: 0;
+        transform: translateY(16px);
+        transition:
+          opacity 0.4s,
+          transform 0.4s;
+      }
+      .toast.show {
+        opacity: 1;
+        transform: none;
+      }
+      .toast .lucide {
+        width: 17px;
+        height: 17px;
+        color: var(--clay-soft);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+        html {
+          scroll-behavior: auto;
+        }
+        .reveal {
+          opacity: 1;
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#inicio">Saltar al contenido</a>
+    <div class="grain" aria-hidden="true"></div>
+
+    <!-- Sprite: glifo oficial de WhatsApp (reutilizable) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <symbol id="ico-wa" viewBox="0 0 24 24">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.52-.52.222-.174.372-.297.52-.52.148-.174.099-.396-.025-.62-.124-.223-.67-1.618-.917-2.216-.246-.599-.492-.492-.67-.5-.174-.009-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </symbol>
+    </svg>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header" id="siteHeader">
+      <div class="header-in">
+        <a class="brand" href="#inicio" aria-label="Hotel Mainumby — inicio">
+          <img
+            class="logo-img"
+            data-img="logoClaro"
+            data-fallback="Hotel Mainumby"
+            alt="Hotel Mainumby"
+          />
+        </a>
+        <nav class="nav" aria-label="Principal">
+          <a href="#habitaciones">Habitaciones</a>
+          <a href="#hotel">El hotel</a>
+          <a href="#beneficios">Beneficios</a>
+          <a href="#chajari">Chajarí</a>
+          <a href="#ubicacion">Ubicación</a>
+          <a href="#consulta">Consulta</a>
+        </nav>
+        <span class="clock"
+          ><span class="dot" aria-hidden="true"></span>Chajarí ·
+          <span data-clock>--:--</span></span
+        >
+        <div class="h-social">
+          <a
+            href="https://www.instagram.com/hotel_mainumby_chajari/"
+            target="_blank"
+            rel="noopener"
+            aria-label="Instagram"
+            ><svg class="lucide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+          <a
+            href="https://www.facebook.com/hotelmainumbyfederacion1/"
+            id="fbHeader"
+            target="_blank"
+            rel="noopener"
+            aria-label="Facebook"
+            ><svg class="lucide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        </div>
+        <a href="#consulta" class="btn btn-solid header-cta">Consultar</a>
+        <button class="burger" id="burgerBtn" aria-label="Abrir menú">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- ================= MENÚ OVERLAY ================= -->
+    <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+      <div class="mo-top">
+        <span class="brand dark-brand">
+          <img
+            class="logo-img"
+            data-img="logoOscuro"
+            data-fallback="Hotel Mainumby"
+            alt="Hotel Mainumby"
+          />
+        </span>
+        <button class="mo-close" id="menuCloseBtn" aria-label="Cerrar menú">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <nav class="mo-nav" aria-label="Menú">
+        <a class="m-link" href="#hotel"
+          ><span class="label">01</span>El hotel</a
+        >
+        <a class="m-link" href="#habitaciones"
+          ><span class="label">02</span>Habitaciones</a
+        >
+        <a class="m-link" href="#beneficios"
+          ><span class="label">03</span>Beneficios</a
+        >
+        <a class="m-link" href="#chajari"
+          ><span class="label">04</span>Descubrí Chajarí</a
+        >
+        <a class="m-link" href="#estadia"
+          ><span class="label">05</span>Simulador</a
+        >
+        <a class="m-link" href="#ubicacion"
+          ><span class="label">06</span>Ubicación</a
+        >
+        <a class="m-link" href="#consulta"
+          ><span class="label">07</span>Consultar</a
+        >
+      </nav>
+      <div class="mo-foot">
+        <span>Urquiza 1040 · Chajarí · Entre Ríos</span>
+        <span>hotelmainumbyreservas@gmail.com</span>
+        <span>@hotel_mainumby_chajari</span>
+      </div>
+    </div>
+
+    <main>
+      <!-- ================= HERO ================= -->
+      <section class="hero container" id="inicio">
+        <div class="hero-grid">
+          <div>
+            <p class="label hero-kicker">
+              Hotel · Urquiza 1040 · Chajarí, Entre Ríos · Argentina
+            </p>
+            <h1 class="hero-title">
+              <span class="hl"><span class="hl-in">Sentite como</span></span>
+              <span class="hl"
+                ><span class="hl-in"><em>en casa,</em></span></span
+              >
+              <span class="hl"
+                ><span class="hl-in">en el corazón de Chajarí.</span></span
+              >
+            </h1>
+            <div class="hero-status">
+              <span class="dot" aria-hidden="true"></span>
+              <p id="statusText">Consultando la hora en Chajarí…</p>
+            </div>
+            <div class="hero-ctas">
+              <a href="#estadia" class="btn btn-solid"
+                >Calcular mi estadía <i data-lucide="arrow-right"></i
+              ></a>
+              <a href="#" class="btn btn-ghost wa-link" data-ctx="general"
+                ><svg class="lucide wa-ico" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><use href="#ico-wa"/></svg>WhatsApp directo</a
+              >
+            </div>
+          </div>
+          <div class="hero-media">
+            <figure class="main slot">
+              <img
+                data-img="heroPrincipal"
+                data-slot
+                alt="Fachada del Hotel Mainumby sobre Urquiza"
+              />
+              <div class="slot-ph">
+                <i data-lucide="image"></i><span>Fachada del hotel</span
+                ><small>Bloque: Exteriores · pendiente</small>
+              </div>
+            </figure>
+            <div class="small slot">
+              <img
+                data-img="heroChica"
+                data-slot
+                alt="Recepción del Hotel Mainumby"
+                loading="lazy"
+              />
+              <div class="slot-ph">
+                <i data-lucide="image"></i><span>Recepción</span
+                ><small>Bloque: Comunes</small>
+              </div>
+            </div>
+            <figcaption class="hero-cap">
+              Fachada sobre Urquiza — foto pendiente de carga.
+            </figcaption>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="n" data-count="12" data-suffix=":00">0</span
+            ><span class="label">Check-in desde</span>
+          </div>
+          <div class="stat">
+            <span class="n" data-count="10" data-suffix=":00">0</span
+            ><span class="label">Check-out hasta</span>
+          </div>
+          <div class="stat">
+            <span class="n" data-count="3">0</span
+            ><span class="label">Categorías de habitación</span>
+          </div>
+          <div class="stat">
+            <span class="n" data-count="25" data-suffix="%">0</span
+            ><span class="label">Seña que confirma tu reserva</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= MARQUEE ================= -->
+      <div class="marquee" aria-hidden="true">
+        <div class="mq-track">
+          <div class="mq-group" id="mqA"></div>
+          <div class="mq-group" id="mqB"></div>
+        </div>
+      </div>
+
+      <!-- ================= (01) EL HOTEL ================= -->
+      <section id="hotel">
+        <div class="container">
+          <div class="sec-head reveal">
+            <div class="sec-meta">
+              <span class="label">(01)</span><span class="label">El hotel</span>
+            </div>
+            <h2 class="sec-title">Céntrico, tranquilo, <em>de la casa</em></h2>
+          </div>
+          <p class="place-lead reveal">
+            En Urquiza 1040, a metros de todo, te recibe un hotel de tamaño
+            humano donde lo importante es simple: que duermas bien y que quieras
+            volver.
+          </p>
+          <div class="place-cols">
+            <p class="reveal" data-delay="1">
+              Estamos en pleno centro de Chajarí: la peatonal, los comercios y
+              la gastronomía quedan a un corto paseo, y las <b>Termas</b> y el
+              <b>Lago Salto Grande</b> a un viaje cortísimo. Vengas por termas,
+              por el lago o por trabajo, todo está cerca.
+            </p>
+            <p class="reveal" data-delay="2">
+              Dentro del hotel, la promesa es la misma todos los días:
+              <b>limpieza diaria</b> en cada habitación,
+              <b>atención personalizada</b> de gente de la casa,
+              <b>ascensor</b> para subir sin esfuerzo y un
+              <b>ambiente tranquilo</b> para descansar de verdad. El desayuno
+              está incluido en las tres categorías.
+            </p>
+          </div>
+          <div class="place-pano reveal">
+            <figure class="slot" id="panoSlot">
+              <img
+                data-img="panoramica"
+                data-slot
+                alt="Vista de la fachada y accesos del hotel"
+                loading="lazy"
+              />
+              <div class="slot-ph">
+                <i data-lucide="image"></i><span>Fachada y accesos</span
+                ><small>Bloque: Exteriores · pendiente</small>
+              </div>
+            </figure>
+            <figcaption>
+              Urquiza 1040 — la puerta de la casa. Fotografía pendiente.
+            </figcaption>
+          </div>
+          <div class="place-data reveal">
+            <div class="pd"><b>Ascensor</b><span>Todos los pisos</span></div>
+            <div class="pd">
+              <b>Estacionamiento</b><span>Cerrado · sin techo</span>
+            </div>
+            <div class="pd"><b>Desayuno</b><span>Incluido</span></div>
+            <div class="pd"><b>Limpieza</b><span>Diaria</span></div>
+          </div>
+
+          <div class="gal-title reveal">
+            <h3>Exteriores y accesos</h3>
+            <span class="hint"
+              >Arrastrá la tira · tocá una foto para ampliarla</span
+            >
+          </div>
+          <div class="strip reveal" id="galExteriores"><!-- generada --></div>
+
+          <div class="gal-title reveal">
+            <h3>Espacios comunes</h3>
+            <span class="hint"
+              >Recepción, desayunador, ascensor y pasillos</span
+            >
+          </div>
+          <div class="strip reveal" id="galComunes"><!-- generada --></div>
+        </div>
+      </section>
+
+      <!-- ================= (02) HABITACIONES ================= -->
+      <section id="habitaciones">
+        <div class="container">
+          <div class="sec-head reveal">
+            <div class="sec-meta">
+              <span class="label">(02)</span
+              ><span class="label">Habitaciones y tarifas</span>
+            </div>
+            <h2 class="sec-title">
+              Tres categorías, <em>una misma calidez</em>
+            </h2>
+            <p class="sec-sub">
+              Todas con baño privado, limpieza diaria y desayuno incluido. Pasá
+              el cursor por la lista para asomarte; tocá una para conocerla en
+              detalle.
+            </p>
+          </div>
+          <ul class="rooms reveal" id="roomsList">
+            <!-- filas generadas -->
+          </ul>
+          <p class="rooms-note reveal">
+            Tarifas por noche en pesos argentinos. Amenities de cortesía: jabón
+            y shampoo dúo, con reposición según solicitud en Standard y
+            reposición diaria en Superior y Premium.
+          </p>
+
+          <div class="comp-wrap reveal">
+            <table class="comp">
+              <thead>
+                <tr>
+                  <th>Comparativa</th>
+                  <th>Standard</th>
+                  <th>Superior</th>
+                  <th>Premium · 2 ambientes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th>Capacidad</th>
+                  <td>Hasta 3 personas</td>
+                  <td>Hasta 3 personas</td>
+                  <td>Hasta 5 personas</td>
+                </tr>
+                <tr>
+                  <th>Camas</th>
+                  <td>Matrimonial y/o individuales</td>
+                  <td>Matrimonial y/o individuales</td>
+                  <td>Matrimonial + 2/3 individuales</td>
+                </tr>
+                <tr>
+                  <th>Televisor</th>
+                  <td>LED 24"</td>
+                  <td>LED 30" HD</td>
+                  <td>LED 30"</td>
+                </tr>
+                <tr>
+                  <th>Wi-Fi en la habitación</th>
+                  <td>
+                    <i data-lucide="minus"></i>
+                    <span class="dim">lobby/desayunador</span>
+                  </td>
+                  <td><i data-lucide="check"></i></td>
+                  <td><i data-lucide="check"></i></td>
+                </tr>
+                <tr>
+                  <th>Frigobar</th>
+                  <td><i data-lucide="minus"></i></td>
+                  <td><i data-lucide="check"></i></td>
+                  <td>Con snacks</td>
+                </tr>
+                <tr>
+                  <th>Caja de seguridad</th>
+                  <td><i data-lucide="minus"></i></td>
+                  <td><i data-lucide="check"></i></td>
+                  <td><i data-lucide="check"></i></td>
+                </tr>
+                <tr>
+                  <th>Baño</th>
+                  <td>Privado</td>
+                  <td>Con bañera</td>
+                  <td>Con mampara</td>
+                </tr>
+                <tr>
+                  <th>Clima</th>
+                  <td>Aire acondicionado central</td>
+                  <td>Split + radiadores</td>
+                  <td>Split + radiadores</td>
+                </tr>
+                <tr>
+                  <th>Estacionamiento</th>
+                  <td class="dim">Opcional, sujeto a disponibilidad</td>
+                  <td>Incluido</td>
+                  <td>Incluido</td>
+                </tr>
+                <tr>
+                  <th>Limpieza</th>
+                  <td>Diaria</td>
+                  <td>Diaria + reposición de amenities</td>
+                  <td>Diaria + reposición de amenities</td>
+                </tr>
+                <tr>
+                  <th>Desayuno</th>
+                  <td><i data-lucide="check"></i></td>
+                  <td><i data-lucide="check"></i></td>
+                  <td><i data-lucide="check"></i></td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="comp-note">
+              En Standard, el Wi-Fi se disfruta en el lobby y el desayunador; el
+              estacionamiento es opcional y sujeto a disponibilidad.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= (03) BENEFICIOS ================= -->
+      <section id="beneficios" class="dark">
+        <div class="container">
+          <div class="sec-head reveal">
+            <div class="sec-meta">
+              <span class="label">(03)</span
+              ><span class="label">Pagos y beneficios</span>
+            </div>
+            <h2 class="sec-title">
+              Formas de pagar <em>y beneficios para vos</em>
+            </h2>
+            <p class="sec-sub">
+              Queremos que planear el viaje sea lo más fácil del viaje. Por eso
+              creamos estas modalidades y alianzas para nuestros huéspedes.
+            </p>
+          </div>
+          <div class="ben-grid">
+            <article class="ben ben-featured reveal">
+              <div>
+                <span class="fin-badge"
+                  ><i data-lucide="hand-coins"></i>Financiamiento Mainumby</span
+                >
+                <h3>Pagá tu estadía por partes, sin apuro</h3>
+                <p class="sub">
+                  Nuestra modalidad de pago anticipado flexible, pensada para
+                  planificar el viaje sin presión.
+                </p>
+                <ul class="fin-steps">
+                  <li>
+                    <span class="n">1</span>
+                    <div>
+                      Elegís los <b>montos y la frecuencia</b> de las
+                      transferencias según tu comodidad.
+                    </div>
+                  </li>
+                  <li>
+                    <span class="n">2</span>
+                    <div>
+                      Con cada transferencia te enviamos un
+                      <b>comprobante</b> con lo abonado y el
+                      <b>saldo restante</b>.
+                    </div>
+                  </li>
+                  <li>
+                    <span class="n">3</span>
+                    <div>
+                      Completás el total <b>antes de tu ingreso</b>: tu reserva
+                      queda confirmada desde el primer pago.
+                    </div>
+                  </li>
+                </ul>
+                <p class="sub" style="margin-top: 14px">
+                  Reemplaza la seña fija tradicional y confirma tu reserva desde
+                  la primera transferencia.
+                </p>
+              </div>
+              <div>
+                <div class="fin-logo">
+                  <img data-img="logoFin" alt="Financiamiento Mainumby" />
+                </div>
+                <div class="ben-act">
+                  <button class="btn btn-gold" data-prefin>
+                    Consultar por Financiamiento
+                    <i data-lucide="arrow-right"></i>
+                  </button>
+                  <a href="#" class="link-wa wa-link" data-ctx="financiamiento"
+                    ><svg class="lucide wa-ico" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><use href="#ico-wa"/></svg>O preguntanos por WhatsApp</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="ben reveal">
+              <div class="ben-ico"><i data-lucide="badge-percent"></i></div>
+              <h3>Descuento por pago en efectivo</h3>
+              <p class="sub">
+                Abonando la estadía en efectivo, el descuento se aplica solo:
+              </p>
+              <div class="cash-nums">
+                <div class="cash-box">
+                  <b>7%</b><span>estadías de menos de 3 noches</span>
+                </div>
+                <div class="cash-box">
+                  <b>10%</b><span>estadías de 3 noches o más</span>
+                </div>
+              </div>
+              <div class="ben-act">
+                <a class="link-wa" href="#estadia"
+                  >Simulalo en el paso 05 <i data-lucide="arrow-down-right"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="ben reveal">
+              <div class="ben-ico"><i data-lucide="utensils"></i></div>
+              <h3>Alianzas gastronómicas</h3>
+              <p class="sub">
+                Beneficios exclusivos y opciones de media pensión para huéspedes
+                en restaurantes aliados de Chajarí:
+              </p>
+              <div class="menu-day">
+                <div class="md-row">
+                  <span class="md-course">01</span
+                  ><span class="md-dish">Don Francisco</span
+                  ><span class="md-price">Beneficio para huéspedes</span>
+                </div>
+                <div class="md-row">
+                  <span class="md-course">02</span
+                  ><span class="md-dish">Don Pedro</span
+                  ><span class="md-price">Beneficio para huéspedes</span>
+                </div>
+                <div class="md-row">
+                  <span class="md-course">03</span
+                  ><span class="md-dish">Punto Vital</span
+                  ><span class="md-price">Beneficio para huéspedes</span>
+                </div>
+              </div>
+              <p class="rest-note">
+                Pedí el detalle de cada beneficio y las opciones de media
+                pensión en recepción o por WhatsApp.
+              </p>
+              <div class="ben-act">
+                <a href="#" class="link-wa wa-link" data-ctx="alianzas"
+                  >Pedir el detalle de beneficios</a
+                >
+              </div>
+            </article>
+
+            <article class="ben ben-wide reveal">
+              <div class="row">
+                <div class="ben-ico"><i data-lucide="users"></i></div>
+                <div>
+                  <h3>Grupos y delegaciones</h3>
+                  <p class="sub">
+                    Tarifas especiales para contingentes, eventos deportivos y
+                    grupos. Contanos cuántos son y armamos la propuesta.
+                  </p>
+                </div>
+              </div>
+              <div class="ben-act" style="margin-top: 0">
+                <a href="#" class="btn btn-ghost wa-link" data-ctx="grupos"
+                  ><i data-lucide="message-circle"></i>Pedir cotización para
+                  grupos</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= (04) DESCUBRÍ CHAJARÍ ================= -->
+      <section id="chajari">
+        <div class="container">
+          <div class="sec-head reveal">
+            <div class="sec-meta">
+              <span class="label">(04)</span
+              ><span class="label">El destino</span>
+            </div>
+            <div class="sec-head-row">
+              <h2 class="sec-title">Descubrí <em>Chajarí</em></h2>
+              <div class="exp-arrows">
+                <button id="expPrev" aria-label="Anterior">
+                  <i data-lucide="chevron-left"></i>
+                </button>
+                <button id="expNext" aria-label="Siguiente">
+                  <i data-lucide="chevron-right"></i>
+                </button>
+              </div>
+            </div>
+            <p class="sec-sub">
+              Termas, lago, naturaleza y buena mesa, a pocos minutos del hotel.
+              Arrastrá la tira o usá las flechas; tocá una foto para ampliarla.
+            </p>
+          </div>
+        </div>
+        <div class="exp-track" id="townTrack"><!-- generada --></div>
+        <div class="container">
+          <p class="town-note reveal">
+            Bloque de fotos de destino: cada tarjeta espera su imagen. Cuando
+            las subas, la vista ampliada se activa sola.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= (05) SIMULADOR ================= -->
+      <section id="estadia">
+        <div class="container">
+          <div class="sec-head reveal">
+            <div class="sec-meta">
+              <span class="label">(05)</span
+              ><span class="label">Simulador de estadía</span>
+            </div>
+            <h2 class="sec-title">Calculá tu estadía <em>en segundos</em></h2>
+            <p class="sec-sub">
+              Elegí categoría, fechas y personas: el desglose se calcula en
+              vivo, con el descuento por efectivo y la seña del 25%. Después
+              cargamos todo en tu consulta.
+            </p>
+          </div>
+          <div class="booking reveal">
+            <div>
+              <p class="b-title">Elige tu habitación</p>
+              <div class="room-radios" id="roomRadios">
+                <!-- radios generadas -->
+              </div>
+              <div class="b-grid">
+                <div class="b-field">
+                  <label for="checkin">Llegada</label
+                  ><input type="date" id="checkin" />
+                </div>
+                <div class="b-field">
+                  <label for="checkout">Salida</label
+                  ><input type="date" id="checkout" />
+                </div>
+                <div class="b-field">
+                  <label>Huéspedes</label>
+                  <div class="stepper">
+                    <button
+                      type="button"
+                      id="guestMinus"
+                      aria-label="Menos huéspedes"
+                    >
+                      <i data-lucide="minus"></i>
+                    </button>
+                    <span class="g-num" id="guestCount">2</span>
+                    <button
+                      type="button"
+                      id="guestPlus"
+                      aria-label="Más huéspedes"
+                    >
+                      <i data-lucide="plus"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <p class="b-hint" id="capHint"></p>
+              <p class="mod-label b-title">Modalidad de pago</p>
+              <div class="mod-row" id="modChips">
+                <button
+                  type="button"
+                  class="mod-chip active"
+                  data-mod="efectivo"
+                >
+                  Efectivo (con descuento)
+                </button>
+                <button type="button" class="mod-chip" data-mod="transferencia">
+                  Transferencia
+                </button>
+                <button
+                  type="button"
+                  class="mod-chip"
+                  data-mod="financiamiento"
+                >
+                  Financiamiento Mainumby
+                </button>
+              </div>
+              <p class="b-error" id="bError" role="alert"></p>
+              <button type="button" class="btn btn-solid b-submit" id="simLoad">
+                Cargar estos datos en la consulta
+                <i data-lucide="arrow-down"></i>
+              </button>
+              <p class="b-fine">
+                Simulación orientativa; la tarifa definitiva se confirma al
+                reservar. Cancelación según política (ver paso 07).
+              </p>
+            </div>
+            <aside class="quote" id="quote" aria-live="polite">
+              <!-- desglose en vivo -->
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= (06) UBICACIÓN ================= -->
+      <section id="ubicacion">
+        <div class="container">
+          <div class="sec-head reveal">
+            <div class="sec-meta">
+              <span class="label">(06)</span
+              ><span class="label">Ubicación</span>
+            </div>
+            <h2 class="sec-title">En el centro, <em>cerca de todo</em></h2>
+          </div>
+          <div class="ub-grid">
+            <div class="ub-card reveal">
+              <h3>Urquiza 1040,<br />Chajarí — Entre Ríos</h3>
+              <p class="ub-addr">
+                <i data-lucide="map-pin"></i
+                ><span
+                  >En pleno centro de la ciudad, a metros de la peatonal, del
+                  comercio y de la gastronomía local. Las Termas y el Lago Salto
+                  Grande quedan a un viaje cortísimo.</span
+                >
+              </p>
+              <p class="ub-addr">
+                <i data-lucide="mail"></i
+                ><a href="mailto:hotelmainumbyreservas@gmail.com"
+                  >hotelmainumbyreservas@gmail.com</a
+                >
+              </p>
+              <p class="ub-addr">
+                <i data-lucide="phone"></i
+                ><a href="tel:+5493416941201"
+                  ><b>Ventas y reservas:</b>
+                  <span class="tel-num">+54 9 3416 94-1201</span></a
+                >
+              </p>
+              <p class="ub-addr">
+                <i data-lucide="phone-call"></i
+                ><a href="tel:+5493456408788"
+                  ><b>Recepción 24 hs:</b>
+                  <span class="tel-num">+54 9 3456 40-8788</span></a
+                >
+              </p>
+              <div class="ub-acts">
+                <a
+                  class="btn btn-solid"
+                  href="https://maps.app.goo.gl/4zo7bF6sw9EmtjiP9"
+                  target="_blank"
+                  rel="noopener"
+                  ><i data-lucide="navigation"></i>Cómo llegar</a
+                >
+                <a class="btn btn-ghost wa-link" data-ctx="ubicacion" href="#"
+                  ><svg class="lucide wa-ico" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><use href="#ico-wa"/></svg>Consultar por WhatsApp</a
+                >
+              </div>
+              <p class="mini">
+                Check-in desde las 12:00 hs · Check-out hasta las 10:00 hs
+              </p>
+            </div>
+            <div class="map-wrap reveal">
+              <iframe
+                title="Mapa — Hotel Mainumby, Urquiza 1040, Chajarí"
+                src="https://www.google.com/maps?q=Hotel+Mainumby,+Urquiza+1040,+Chajar%C3%AD,+Entre+R%C3%ADos,+Argentina&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= (07) CONSULTA ================= -->
+      <section id="consulta">
+        <div class="container">
+          <div class="sec-head reveal">
+            <div class="sec-meta">
+              <span class="label">(07)</span
+              ><span class="label">Consultas y reservas</span>
+            </div>
+            <h2 class="sec-title">
+              Hacé tu consulta, <em>te respondemos rápido</em>
+            </h2>
+            <p class="sec-sub">
+              Completá el formulario y elegí cómo enviarlo: por correo a
+              reservas, por WhatsApp con el mensaje ya armado, o copiarlo para
+              donde quieras.
+            </p>
+          </div>
+          <div class="ct-grid">
+            <div class="form-card reveal" id="formCard">
+              <form id="queryForm" novalidate>
+                <div class="f-grid">
+                  <div class="field">
+                    <label for="fName">Nombre y apellido *</label
+                    ><input
+                      id="fName"
+                      type="text"
+                      autocomplete="name"
+                      required
+                      placeholder="Ej: María González"
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="fEmail">Email *</label
+                    ><input
+                      id="fEmail"
+                      type="email"
+                      autocomplete="email"
+                      required
+                      placeholder="maria@email.com"
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="fPhone">Teléfono / WhatsApp</label
+                    ><input
+                      id="fPhone"
+                      type="tel"
+                      autocomplete="tel"
+                      placeholder="+54 9 …"
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="fPax">Cantidad de personas</label
+                    ><select id="fPax"></select>
+                  </div>
+                  <div class="field">
+                    <label for="fIn">Fecha de ingreso</label
+                    ><input id="fIn" type="date" />
+                  </div>
+                  <div class="field">
+                    <label for="fOut">Fecha de salida</label
+                    ><input id="fOut" type="date" />
+                  </div>
+                  <div class="field">
+                    <label for="fCat">Categoría de habitación</label>
+                    <select id="fCat">
+                      <option value="standard">Standard</option>
+                      <option value="superior">Superior</option>
+                      <option value="premium">Premium (2 ambientes)</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="fMod">Modalidad de pago preferida</label>
+                    <select id="fMod">
+                      <option value="efectivo">Efectivo con descuento</option>
+                      <option value="transferencia">Transferencia</option>
+                      <option value="financiamiento">
+                        Financiamiento Mainumby
+                      </option>
+                    </select>
+                  </div>
+                  <div class="field full">
+                    <label for="fMsg">Mensaje</label
+                    ><textarea
+                      id="fMsg"
+                      placeholder="Contanos qué necesitás: horario de llegada, si viajás con niños, grupo, mascotas, etc."
+                    ></textarea>
+                  </div>
+                </div>
+                <div class="f-acts">
+                  <button type="submit" class="btn btn-solid">
+                    <i data-lucide="mail"></i>Enviar por correo
+                  </button>
+                  <button type="button" class="btn btn-gold" id="fWa">
+                    <svg class="lucide wa-ico" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><use href="#ico-wa"/></svg>Enviar por WhatsApp
+                  </button>
+                  <button type="button" class="btn btn-ghost" id="fCopy">
+                    <i data-lucide="copy"></i>Copiar consulta
+                  </button>
+                </div>
+                <p class="f-alt">
+                  * Datos mínimos para poder responderte. Tu consulta llega a
+                  <b>hotelmainumbyreservas@gmail.com</b>.
+                </p>
+              </form>
+            </div>
+
+            <aside class="poli-card reveal">
+              <h3>Antes de reservar</h3>
+              <div class="poli-block">
+                <p class="tt">Horarios</p>
+                <div class="poli-row">
+                  <i data-lucide="door-open"></i>
+                  <div><b>Check-in:</b> desde las 12:00 hs</div>
+                </div>
+                <div class="poli-row">
+                  <i data-lucide="clock"></i>
+                  <div><b>Check-out:</b> hasta las 10:00 hs</div>
+                </div>
+              </div>
+              <div class="poli-block">
+                <p class="tt">Cómo se confirma la reserva</p>
+                <div class="poli-row">
+                  <i data-lucide="wallet"></i>
+                  <div>
+                    Con el <b>25% de seña</b>, o iniciando el
+                    <b>Financiamiento Mainumby</b>, que confirma desde el primer
+                    pago.
+                  </div>
+                </div>
+                <div class="poli-row">
+                  <i data-lucide="clipboard-list"></i>
+                  <div>
+                    <b>Pre check-in:</b> para agilizar tu ingreso te pedimos
+                    nombre completo, DNI, email y celular. Podés enviarlos por
+                    WhatsApp.
+                  </div>
+                </div>
+              </div>
+              <div class="poli-block">
+                <p class="tt">Política de cancelación</p>
+                <ul class="cancel">
+                  <li>
+                    <span>Más de 20 días de anticipación</span
+                    ><b>100% reembolso*</b>
+                  </li>
+                  <li>
+                    <span>10 días de anticipación</span><b>50% reembolso*</b>
+                  </li>
+                  <li><span>5 días o menos</span><b>Reprogramación</b></li>
+                </ul>
+                <p class="poli-fine">
+                  * Menos gastos. En todos los casos también podés optar por
+                  reprogramar tu estadía.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CIERRE ================= -->
+      <section class="final container">
+        <p class="final-kicker reveal">
+          Llegada desde las 12:00 · Salida hasta las 10:00
+        </p>
+        <h2 class="final-title reveal">Te <em>esperamos</em>.</h2>
+        <div class="final-ctas reveal">
+          <a href="#estadia" class="btn btn-solid"
+            >Calcular mi estadía <i data-lucide="arrow-right"></i
+          ></a>
+          <a href="mailto:hotelmainumbyreservas@gmail.com" class="btn btn-ghost"
+            ><i data-lucide="mail"></i>hotelmainumbyreservas@gmail.com</a
+          >
+        </div>
+        <p class="final-social reveal">
+          <svg class="lucide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg><a
+            href="https://www.instagram.com/hotel_mainumby_chajari/"
+            target="_blank"
+            rel="noopener"
+            >@hotel_mainumby_chajari</a
+          >
+          <span>·</span><svg class="lucide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg><a href="https://www.facebook.com/hotelmainumbyfederacion1/" id="fbFinal" target="_blank" rel="noopener">Hotel Mainumby Chajarí</a>
+        </p>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer id="contacto">
+      <div class="container">
+        <div class="foot-grid">
+          <div class="foot-brand">
+            <span class="brand dark-brand">
+              <img
+                class="logo-img"
+                data-img="logoOscuro"
+                data-fallback="Hotel Mainumby"
+                alt="Hotel Mainumby"
+              />
+            </span>
+            <p>
+              Un hotel céntrico y tranquilo para descansar en Chajarí, con la
+              atención de gente de la casa.
+            </p>
+          </div>
+          <div class="f-col">
+            <p class="f-head">Contacto</p>
+            <p>Urquiza 1040, Chajarí,<br />Entre Ríos, Argentina</p>
+            <a href="mailto:hotelmainumbyreservas@gmail.com"
+              >hotelmainumbyreservas@gmail.com</a
+            >
+            <a href="tel:+5493416941201"
+              >Ventas y reservas ·
+              <span class="tel-num">+54 9 3416 94-1201</span></a
+            >
+            <a href="tel:+5493456408788"
+              >Recepción 24 hs ·
+              <span class="tel-num">+54 9 3456 40-8788</span></a
+            >
+            <a
+              href="https://maps.app.goo.gl/4zo7bF6sw9EmtjiP9"
+              target="_blank"
+              rel="noopener"
+              >Ver en Google Maps</a
+            >
+          </div>
+          <div class="f-col">
+            <p class="f-head">Horarios</p>
+            <p>Check-in: desde 12:00 hs</p>
+            <p>Check-out: hasta 10:00 hs</p>
+            <p>Desayuno incluido</p>
+          </div>
+          <div class="f-col f-now">
+            <p class="f-head">Ahora en Chajarí</p>
+            <p class="big">
+              <span class="dot" aria-hidden="true"></span
+              ><span data-clock>--:--</span>
+            </p>
+            <p class="ph" data-phase>—</p>
+            <div class="f-social" style="margin-top: 18px">
+              <a
+                href="https://www.instagram.com/hotel_mainumby_chajari/"
+                target="_blank"
+                rel="noopener"
+                aria-label="Instagram"
+                ><svg class="lucide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+              <a
+                href="https://www.facebook.com/hotelmainumbyfederacion1/"
+                id="fbFooter"
+                target="_blank"
+                rel="noopener"
+                aria-label="Facebook"
+                ><svg class="lucide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+              <a
+                href="#"
+                class="wa-link"
+                data-ctx="general"
+                aria-label="WhatsApp"
+                ><svg class="lucide wa-ico" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><use href="#ico-wa"/></svg></a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="foot-bottom">
+          <span
+            >© <span id="year"></span> Hotel Mainumby · Chajarí, Entre
+            Ríos</span
+          >
+          <span
+            >Estacionamiento cerrado sin techo · Ascensor · Limpieza
+            diaria</span
+          >
+          <span>Hecho con calidez entrerriana</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- imagen que persigue al cursor sobre la lista de habitaciones -->
+    <div class="room-follower" id="roomFollower" aria-hidden="true">
+      <img alt="" />
+    </div>
+
+    <!-- modal de detalle de habitación -->
+    <div class="room-modal" id="roomModal" aria-hidden="true">
+      <div class="room-backdrop" data-close></div>
+      <aside
+        class="room-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Detalle de habitación"
+      >
+        <button class="room-close" data-close aria-label="Cerrar">
+          <i data-lucide="x"></i>
+        </button>
+        <div class="room-media" id="roomMedia">
+          <div class="slot" id="slotA">
+            <img id="rmImgA" alt="" />
+            <div class="slot-ph">
+              <i data-lucide="image"></i><span id="phA">Foto 1</span
+              ><small>Bloque: Habitaciones · pendiente</small>
+            </div>
+          </div>
+          <div class="slot" id="slotB">
+            <img id="rmImgB" alt="" />
+            <div class="slot-ph">
+              <i data-lucide="image"></i><span id="phB">Foto 2</span
+              ><small>Bloque: Habitaciones · pendiente</small>
+            </div>
+          </div>
+        </div>
+        <p class="room-media-hint">Tocá las fotos para ampliarlas.</p>
+        <div class="room-body">
+          <span class="label" id="rmNum"></span>
+          <h3 class="rm-name" id="rmName"></h3>
+          <p class="rm-view" id="rmView"></p>
+          <p class="rm-desc" id="rmDesc"></p>
+          <ul class="rm-amen" id="rmAmen"></ul>
+          <p class="rm-specs" id="rmSpecs"></p>
+          <table class="rates" id="rmRates">
+            <caption>
+              Tarifas por noche
+            </caption>
+            <tbody></tbody>
+          </table>
+          <div class="rm-foot">
+            <div class="rm-price">
+              <span class="label">Desde / noche</span><b id="rmPrice"></b>
+            </div>
+            <button class="btn btn-solid" id="rmCta">
+              Consultar esta habitación
+            </button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- lightbox -->
+    <div class="lb" id="lb" aria-hidden="true">
+      <div class="lb-back" data-lbclose></div>
+      <figure
+        class="lb-fig"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Galería de fotos"
+      >
+        <button class="lb-close" data-lbclose aria-label="Cerrar galería">
+          <i data-lucide="x"></i>
+        </button>
+        <button class="lb-btn lb-prev" id="lbPrev" aria-label="Anterior">
+          <i data-lucide="chevron-left"></i>
+        </button>
+        <div class="lb-stage">
+          <img id="lbImg" alt="" />
+          <div class="lb-ph" id="lbPh">
+            <i data-lucide="image"></i><span id="lbPhLabel"></span
+            ><small>Foto pendiente de carga</small>
+          </div>
+        </div>
+        <button class="lb-btn lb-next" id="lbNext" aria-label="Siguiente">
+          <i data-lucide="chevron-right"></i>
+        </button>
+        <figcaption class="lb-cap">
+          <span id="lbLabel"></span><span id="lbCount"></span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- WhatsApp flotante -->
+    <a
+      class="wa-float wa-link"
+      data-ctx="general"
+      href="#"
+      aria-label="Escribinos por WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.52-.52.222-.174.372-.297.52-.52.148-.174.099-.396-.025-.62-.124-.223-.67-1.618-.917-2.216-.246-.599-.492-.492-.67-.5-.174-.009-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+        />
+      </svg>
+    </a>
+    <span class="wa-tip" id="waTip">¿Nos consultamos? Respondemos rápido</span>
+    <div class="toast-wrap" id="toasts"></div>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      /* ════════════════════════════════════════════════════════════════
+   ARCHIVOS — ÚNICO LUGAR DONDE TOCAR LAS RUTAS DE IMÁGENES Y LOGOS.
+   Poné entre comillas el nombre REAL de tus archivos tal cual están
+   en tu carpeta (con extensión). Ejemplo:
+       heroPrincipal: 'IMG_20240512.jpg',
+   Los archivos van junto al index.html (podés usar las subcarpetas
+   que se muestran, o cambiar la ruta completa si los tenés en otro lado).
+   Si un archivo no existe todavía, se muestra el marcador punteado.
+   ════════════════════════════════════════════════════════════════ */
+      const ARCHIVOS = {
+        /* ── LOGOS: se muestran tal cual son, sin modificaciones ── */
+        logoClaro: "assets/logo/logo-principal.png", // logo para fondos claros (header)
+        logoOscuro: "assets/logo/logo-blanco.png", // logo para fondos oscuros (menú y footer)
+        logoFin: "assets/logo/logo-financiamiento-claro.png", // logo de Financiamiento (versión clara para fondo oscuro)
+        favicon: "assets/logo/favicon.png", // ícono de la pestaña (colibrí solo, cuadrado)
+
+        /* ── HERO ── */
+        heroPrincipal: "assets/exteriores/fachada-1.jpg", // foto grande vertical (3:4) del hero
+        heroChica: "assets/comunes/recepcion-1.jpg", // foto chica con marco del hero
+        panoramica: "assets/exteriores/fachada-2.jpg", // panorámica ancha (16:7) del bloque El hotel
+
+        /* ── EXTERIORES / AFUERAS ── */
+        extFachada1: "assets/exteriores/fachada-1.jpg",
+        extAcceso: "assets/exteriores/acceso-1.jpg",
+        extEstacionamiento: "assets/exteriores/estacionamiento-1.jpg",
+        extFachada2: "assets/exteriores/fachada-2.jpg",
+
+        /* ── ESPACIOS COMUNES ── */
+        comRecepcion: "assets/comunes/recepcion-1.jpg",
+        comDesayunador: "assets/comunes/desayunador-1.jpg",
+        comAscensor: "assets/comunes/ascensor-1.jpg",
+        comPasillo: "assets/comunes/pasillo-1.jpg",
+        comEscaleras1: "assets/comunes/escaleras-1.jpg", // galería: escaleras
+        comEscaleras2: "assets/comunes/escaleras-2.jpg", // galería: escaleras hacia el hall
+        comDesayunadorNoche1: "assets/comunes/desayunador-noche-1.jpg", // galería: desayunador de noche
+        comDesayunadorNoche2: "assets/comunes/desayunador-noche-2.jpg", // galería: desayunador en evento
+        comDesayunadorSalon1: "assets/comunes/desayunador-salon-1.jpg", // galería: salón del desayunador
+        comDesayunadorSalon2: "assets/comunes/desayunador-salon-2.jpg", // galería: mesas del desayunador
+
+        /* ── HABITACIONES (la foto "1" de cada categoría es la portada) ── */
+        std1: "assets/habitaciones/standard-1.jpg",
+        std2: "assets/habitaciones/standard-2.jpg",
+        std3: "assets/habitaciones/standard-3.jpg",
+        std4: "assets/habitaciones/standard-4.jpg",
+        std5: "assets/habitaciones/standard-5.jpg", // foto extra para la galería lightbox
+        sup1: "assets/habitaciones/superior-1.jpg",
+        sup2: "assets/habitaciones/superior-2.jpg",
+        sup3: "assets/habitaciones/superior-3.jpg",
+        sup4: "assets/habitaciones/superior-4.jpg",
+        sup5: "assets/habitaciones/superior-5.jpg", // foto extra para la galería lightbox
+        sup6: "assets/habitaciones/superior-6.jpg", // foto extra para la galería lightbox
+        pre1: "assets/habitaciones/premium-1.jpg",
+        pre2: "assets/habitaciones/premium-2.jpg",
+        pre3: "assets/habitaciones/premium-3.jpg",
+        pre4: "assets/habitaciones/premium-4.jpg",
+
+        /* ── CHAJARÍ Y ALREDEDORES ── */
+        chTermas: "assets/chajari/termas-1.jpg",
+        chLago: "assets/chajari/lago-1.jpg",
+        chNaturaleza: "assets/chajari/naturaleza-1.jpg",
+        chGastronomia: "assets/chajari/gastronomia-1.jpg",
+        chCentro: "assets/chajari/centro-1.jpg",
+        chEventos: "assets/chajari/eventos-1.jpg",
+        chTermas2: "assets/chajari/termas-2.jpg", // galería: pileta climatizada
+        chTermas3: "assets/chajari/termas-3.jpg", // galería: acceso a las Termas
+        chTermas4: "assets/chajari/termas-4.jpg", // galería: pileta exterior
+        chTermas5: "assets/chajari/termas-5.jpg", // galería: atardecer termal
+        chTermas6: "assets/chajari/termas-6.jpg", // galería: sector cubierto
+        chBienvenida: "assets/chajari/cartel-bienvenida-1.jpg", // galería: cartel de bienvenida
+      };
+      const R = (k) => ARCHIVOS[k] || "";
+
+      /* ================================================================
+   CONFIGURACIÓN — datos de contacto del hotel.
+   whatsapp: número de Ventas y reservas en formato internacional,
+   sin + ni espacios. Ejemplo: 5493416941201
+   ================================================================ */
+      const CONFIG = {
+        email: "hotelmainumbyreservas@gmail.com",
+        whatsapp: "5493416941201", // Ventas y reservas
+        facebook: "https://www.facebook.com/hotelmainumbyfederacion1/", // ← página oficial de Facebook
+        instagram: "https://www.instagram.com/hotel_mainumby_chajari/",
+        maps: "https://maps.app.goo.gl/4zo7bF6sw9EmtjiP9",
+      };
+
+      /* ================================================================
+   DATOS — Habitaciones (tarifas por noche) y galerías.
+   ================================================================ */
+      const ROOMS = [
+        {
+          id: "standard",
+          num: "01",
+          name: "Habitación Standard",
+          short: 'Baño privado · TV LED 24"',
+          capMin: 1,
+          capMax: 3,
+          view: "Hasta 3 huéspedes · desayuno incluido",
+          desc: "Cómoda y luminosa, con todo lo esencial para descansar después de un día de termas, lago o trabajo. Cama doble matrimonial y/o individuales, según cómo viajen.",
+          feats: [
+            ["tv", 'TV LED 24"'],
+            ["snowflake", "Aire acondicionado central"],
+            ["bath", "Baño privado"],
+            ["wind", "Secador de cabello"],
+            ["sparkles", "Limpieza diaria"],
+            ["coffee", "Desayuno incluido"],
+          ],
+          specs:
+            "Wi-Fi en lobby y desayunador · Estacionamiento opcional, sujeto a disponibilidad · Amenities con reposición según solicitud",
+          rates: { 1: 48300, 2: 64400, 3: 96600 },
+          rateRows: [
+            ["Single · 1 persona", 48300],
+            ["Doble · 2 personas", 64400],
+            ["Triple · 3 personas", 96600],
+          ],
+          gal: [
+            { src: R("std1"), label: "Standard — vista general" },
+            { src: R("std2"), label: "Standard — camas" },
+            { src: R("std3"), label: "Standard — baño privado" },
+            { src: R("std4"), label: "Standard — detalle" },
+            { src: R("std5"), label: "Standard — baño (detalle)" },
+          ],
+        },
+        {
+          id: "superior",
+          num: "02",
+          name: "Habitación Superior",
+          short: 'Bañera · frigobar · TV 30" HD',
+          capMin: 1,
+          capMax: 3,
+          view: "Hasta 3 huéspedes · desayuno incluido",
+          desc: "Un paso más de comfort: frigobar, caja de seguridad y una bañera para cerrar el día como corresponde. Calefacción por radiadores para los fríos entrerrianos.",
+          feats: [
+            ["tv", 'TV LED 30" HD'],
+            ["wine", "Frigobar"],
+            ["lock", "Caja de seguridad"],
+            ["bath", "Baño con bañera"],
+            ["snowflake", "Aire acondicionado split"],
+            ["flame", "Calefacción por radiadores"],
+          ],
+          specs:
+            "Wi-Fi en la habitación · Estacionamiento incluido · Limpieza diaria con reposición de amenities",
+          rates: { 1: 64400, 2: 90200, 3: 153500 },
+          rateRows: [
+            ["Single · 1 persona", 64400],
+            ["Doble · 2 personas", 90200],
+            ["Triple · 3 personas", 153500],
+          ],
+          gal: [
+            { src: R("sup1"), label: "Superior — vista general" },
+            { src: R("sup2"), label: "Superior — camas" },
+            { src: R("sup3"), label: "Superior — baño con bañera" },
+            { src: R("sup4"), label: "Superior — detalle" },
+            { src: R("sup5"), label: "Superior — placard" },
+            { src: R("sup6"), label: "Superior — baño (detalle)" },
+          ],
+        },
+        {
+          id: "premium",
+          num: "03",
+          name: "Premium · 2 ambientes",
+          short: "Hasta 5 pax · frigobar con snacks",
+          capMin: 2,
+          capMax: 5,
+          view: "Hasta 5 huéspedes · desayuno incluido",
+          desc: "Dos ambientes para venir en familia o con amigos: cama matrimonial más 2 o 3 individuales, frigobar con snacks de cortesía y espacio de sobra para todos.",
+          feats: [
+            ["tv", 'TV LED 30"'],
+            ["snowflake", "A/A split"],
+            ["flame", "Calefacción por radiadores"],
+            ["lock", "Caja de seguridad"],
+            ["wine", "Frigobar con snacks"],
+            ["bath", "Baño con mampara"],
+          ],
+          specs:
+            "Wi-Fi en la habitación · Estacionamiento incluido · Limpieza diaria con reposición de amenities · 2 ambientes: matrimonial + 2/3 individuales",
+          rates: { 2: 110000, 3: 161000, 4: 210500, 5: 263000 },
+          rateRows: [
+            ["2 personas", 110000],
+            ["3 personas", 161000],
+            ["4 personas", 210500],
+            ["5 personas", 263000],
+          ],
+          gal: [
+            { src: R("pre1"), label: "Premium — ambiente 1" },
+            { src: R("pre2"), label: "Premium — ambiente 2" },
+            { src: R("pre3"), label: "Premium — baño con mampara" },
+            { src: R("pre4"), label: "Premium — detalle" },
+          ],
+        },
+      ];
+
+      const GALS = {
+        exteriores: [
+          { src: R("extFachada1"), label: "Fachada del hotel" },
+          { src: R("extAcceso"), label: "Acceso principal" },
+          {
+            src: R("extEstacionamiento"),
+            label: "Estacionamiento cerrado (sin techo)",
+          },
+          { src: R("extFachada2"), label: "Fachada — detalle" },
+        ],
+        comunes: [
+          { src: R("comRecepcion"), label: "Recepción y lobby" },
+          { src: R("comDesayunador"), label: "Desayunador" },
+          { src: R("comAscensor"), label: "Ascensor" },
+          { src: R("comPasillo"), label: "Pasillos" },
+          { src: R("comEscaleras1"), label: "Escaleras" },
+          { src: R("comEscaleras2"), label: "Escaleras hacia el hall" },
+          { src: R("comDesayunadorNoche1"), label: "Desayunador — noche" },
+          { src: R("comDesayunadorNoche2"), label: "Desayunador — evento" },
+          { src: R("comDesayunadorSalon1"), label: "Desayunador — salón" },
+          { src: R("comDesayunadorSalon2"), label: "Desayunador — mesas" },
+        ],
+        chajari: [
+          {
+            src: R("chTermas"),
+            label: "Termas de Chajarí",
+            title: "Termas de Chajarí",
+            p: "El clásico imperdible: aguas termales para relajar el cuerpo en cualquier época del año.",
+            tags: ["A minutos", "Imperdible"],
+            w: 380,
+            ar: "4/5",
+          },
+          {
+            src: R("chLago"),
+            label: "Lago de Salto Grande",
+            title: "Lago Salto Grande",
+            p: "Playas, pesca y atardeceres enormes sobre el embalse. Ideal para una escapada de tarde.",
+            tags: ["A un corto viaje"],
+            w: 430,
+            ar: "16/10",
+          },
+          {
+            src: R("chCentro"),
+            label: "Centro y peatonal",
+            title: "Centro y comercio",
+            p: "La peatonal, las ferias y los comercios del centro, a un breve paseo de la puerta del hotel.",
+            tags: ["A metros"],
+            w: 320,
+            ar: "1/1",
+          },
+          {
+            src: R("chGastronomia"),
+            label: "Gastronomía local",
+            title: "Buena mesa",
+            p: "Parrillas, bares y cafés; y nuestros restaurantes aliados con beneficios para huéspedes.",
+            tags: ["Con beneficios"],
+            w: 360,
+            ar: "3/4",
+          },
+          {
+            src: R("chNaturaleza"),
+            label: "Naturaleza y espacios verdes",
+            title: "Naturaleza y paseos",
+            p: "Parques, costanera y senderos para caminar, pedalear o simplemente mirar el paisaje.",
+            tags: ["Cerca de todo"],
+            w: 400,
+            ar: "4/5",
+          },
+          {
+            src: R("chEventos"),
+            label: "Fiestas y agenda cultural",
+            title: "Fiestas y eventos",
+            p: "Fiestas populares, ferias y agenda cultural durante todo el año en la ciudad.",
+            tags: ["Consultá la agenda"],
+            w: 420,
+            ar: "16/10",
+          },
+          {
+            src: R("chTermas2"),
+            label: "Termas — pileta climatizada",
+            title: "Pileta climatizada",
+            p: "Aguas termales bajo techo, para disfrutar también cuando el día está fresco.",
+            tags: ["A minutos", "Todo el año"],
+            w: 360,
+            ar: "16/10",
+          },
+          {
+            src: R("chTermas3"),
+            label: "Termas — acceso",
+            title: "Acceso a las Termas",
+            p: "La entrada al complejo termal, a pocos minutos del hotel.",
+            tags: ["A minutos"],
+            w: 340,
+            ar: "1/1",
+          },
+          {
+            src: R("chTermas4"),
+            label: "Termas — pileta exterior",
+            title: "Pileta exterior",
+            p: "Piletas al aire libre y espacios verdes para pasar el día en familia.",
+            tags: ["Imperdible"],
+            w: 400,
+            ar: "4/3",
+          },
+          {
+            src: R("chTermas5"),
+            label: "Termas — atardecer",
+            title: "Atardecer termal",
+            p: "El vapor de las piletas y el cielo entrerriano, justo antes de que caiga el sol.",
+            tags: ["A minutos"],
+            w: 380,
+            ar: "1/1",
+          },
+          {
+            src: R("chTermas6"),
+            label: "Termas — sector cubierto",
+            title: "Sector cubierto",
+            p: "Un espacio techado para descansar y seguir disfrutando del agua termal.",
+            tags: ["Todo el año"],
+            w: 360,
+            ar: "1/1",
+          },
+          {
+            src: R("chBienvenida"),
+            label: "Bienvenida a Chajarí",
+            title: "Bienvenida a Chajarí",
+            p: "El cartel de entrada a la ciudad, a pocos minutos del hotel.",
+            tags: ["A minutos"],
+            w: 420,
+            ar: "16/11",
+          },
+        ],
+      };
+      const MQ = [
+        "Desayuno incluido",
+        "Limpieza diaria",
+        "Ascensor",
+        "Estacionamiento cerrado",
+        "A metros del centro",
+        "Termas de Chajarí",
+        "Lago Salto Grande",
+        "Atención personalizada",
+      ];
+
+      /* ================= Utilidades ================= */
+      const $ = (s) => document.querySelector(s);
+      const $$ = (s) => [...document.querySelectorAll(s)];
+      const fmt = new Intl.NumberFormat("es-AR", {
+        style: "currency",
+        currency: "ARS",
+        maximumFractionDigits: 0,
+      });
+      const fmtDate = new Intl.DateTimeFormat("es-AR", {
+        weekday: "long",
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+      });
+      const cap1 = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+      const parseD = (v) => {
+        const [y, m, d] = v.split("-").map(Number);
+        return new Date(y, m - 1, d);
+      };
+      const iso = (d) =>
+        `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+      const icon = (n) => `<i data-lucide="${n}"></i>`;
+      const waIcon = () =>
+        '<svg class="lucide wa-ico" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><use href="#ico-wa"/></svg>';
+      const lock = (b) => document.body.classList.toggle("locked", b);
+
+      function toast(msg, ic = "check") {
+        const t = document.createElement("div");
+        t.className = "toast";
+        t.innerHTML = (ic === "wa" ? waIcon() : icon(ic)) + `<span>${msg}</span>`;
+        $("#toasts").appendChild(t);
+        lucide.createIcons();
+        requestAnimationFrame(() => t.classList.add("show"));
+        setTimeout(() => {
+          t.classList.remove("show");
+          setTimeout(() => t.remove(), 450);
+        }, 4200);
+      }
+
+      /* Marcadores de foto: si el archivo no existe, el slot muestra su etiqueta */
+      function bindSlots(root = document) {
+        root.querySelectorAll("img[data-slot]").forEach((img) => {
+          const slot = img.closest(".slot");
+          img.addEventListener(
+            "load",
+            () => slot && slot.classList.add("loaded"),
+          );
+          img.addEventListener("error", () => img.remove());
+          if (img.complete && img.naturalWidth === 0) img.remove();
+        });
+      }
+      function setSlotImg(img, slot, src, alt) {
+        img.style.display = "";
+        img.onload = () => slot.classList.add("loaded");
+        img.onerror = () => {
+          img.removeAttribute("src");
+          slot.classList.remove("loaded");
+        };
+        img.src = src;
+        img.alt = alt;
+      }
+
+      /* ================= Aplicar rutas del bloque ARCHIVOS ================= */
+      /* 1) imágenes estáticas del HTML */
+      $$("img[data-img]").forEach((img) => {
+        img.addEventListener("error", () => {
+          /* si el archivo aún no está: solo texto del nombre, nunca un dibujo que imite el logo */
+          const t = document.createElement("span");
+          t.className = "brand-txt";
+          t.innerHTML = `<b>${img.dataset.fallback || "Hotel Mainumby"}</b><span>HOTEL · CHAJARÍ</span>`;
+          img.replaceWith(t);
+        });
+        img.src = R(img.dataset.img);
+      });
+      /* 2) favicon: usa tu archivo si existe */
+      (function () {
+        const test = new Image();
+        test.onload = () => {
+          $("#favicon").href = R("favicon");
+        };
+        test.src = R("favicon");
+      })();
+
+      /* ================= Redes: FB pendiente + WhatsApp por contexto ================= */
+      (function social() {
+        $$("#fbHeader,#fbFooter,#fbFinal").forEach((a) => {
+          if (CONFIG.facebook && CONFIG.facebook !== "#") {
+            a.href = CONFIG.facebook;
+          } else
+            a.addEventListener("click", (e) => {
+              e.preventDefault();
+              toast(
+                "URL de Facebook pendiente: pegala en CONFIG.facebook del código.",
+                "info",
+              );
+            });
+        });
+        const hello = {
+          general:
+            "¡Hola Hotel Mainumby! Quiero consultar disponibilidad y tarifas para mi estadía en Chajarí. Gracias.",
+          financiamiento:
+            "¡Hola Hotel Mainumby! Me interesa el Financiamiento Mainumby para pagar mi estadía por partes. ¿Me cuentan cómo funciona?",
+          alianzas:
+            "¡Hola Hotel Mainumby! Quiero conocer los beneficios en los restaurantes aliados (Don Francisco, Don Pedro, Punto Vital).",
+          grupos:
+            "¡Hola Hotel Mainumby! Somos un grupo/delegación y queremos consultar tarifas especiales para contingentes.",
+          ubicacion:
+            "¡Hola Hotel Mainumby! Vi que están en Urquiza 1040, Chajarí. Quiero hacer una consulta.",
+        };
+        $$(".wa-link").forEach((a) => {
+          a.href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(hello[a.dataset.ctx] || hello.general)}`;
+          a.target = "_blank";
+          a.rel = "noopener";
+        });
+      })();
+
+      /* ================= Reloj vivo — hora real de Chajarí ================= */
+      const PHASES = [
+        [
+          0,
+          5,
+          "Noche entrerriana",
+          "El hotel descansa. Dejanos tu consulta y te respondemos a primera hora.",
+        ],
+        [
+          5,
+          8,
+          "Amanecer",
+          "El lago despierta de a poco; buen momento para organizar el día.",
+        ],
+        [
+          8,
+          12,
+          "Mañana",
+          "Las termas están más tranquilas a esta hora. El check-in abre a las 12:00.",
+        ],
+        [
+          12,
+          14,
+          "Mediodía",
+          "Check-in desde las 12:00: te esperamos con la habitación lista.",
+        ],
+        [
+          14,
+          18,
+          "Tarde",
+          "Hora de termas, lago o siesta. Chajarí va a tu ritmo.",
+        ],
+        [
+          18,
+          21,
+          "Atardecer",
+          "El Salto Grande se enciende de naranja. Imperdible.",
+        ],
+        [
+          21,
+          24,
+          "Noche",
+          "La gastronomía local entra en escena; preguntanos por nuestros restaurantes aliados.",
+        ],
+      ];
+      function nowAR() {
+        const p = new Intl.DateTimeFormat("es-AR", {
+          timeZone: "America/Argentina/Buenos_Aires",
+          hour: "2-digit",
+          minute: "2-digit",
+          hour12: false,
+        }).formatToParts(new Date());
+        return {
+          h: +p.find((x) => x.type === "hour").value,
+          m: p.find((x) => x.type === "minute").value,
+        };
+      }
+      function tick() {
+        const { h, m } = nowAR();
+        $$("[data-clock]").forEach(
+          (el) => (el.textContent = `${String(h).padStart(2, "0")}:${m}`),
+        );
+        const ph = PHASES.find((x) => h >= x[0] && h < x[1]);
+        const verb = h === 1 ? "Es la" : "Son las";
+        $("#statusText").innerHTML =
+          `<b>${verb} ${h}:${m} en Chajarí — ${ph[2]}.</b> ${ph[3]}`;
+        $$("[data-phase]").forEach(
+          (el) => (el.textContent = `${ph[2]}: ${ph[3]}`),
+        );
+      }
+      tick();
+      setInterval(tick, 15000);
+
+      /* ================= Header / overlay / reveals / contadores ================= */
+      const header = $("#siteHeader");
+      addEventListener(
+        "scroll",
+        () => header.classList.toggle("scrolled", scrollY > 40),
+        { passive: true },
+      );
+      const overlay = $("#menuOverlay");
+      $("#burgerBtn").addEventListener("click", () => {
+        overlay.classList.add("open");
+        overlay.setAttribute("aria-hidden", "false");
+        lock(true);
+      });
+      const closeMenu = () => {
+        overlay.classList.remove("open");
+        overlay.setAttribute("aria-hidden", "true");
+        lock(false);
+      };
+      $("#menuCloseBtn").addEventListener("click", closeMenu);
+      $$(".m-link").forEach((a) => a.addEventListener("click", closeMenu));
+
+      const io = new IntersectionObserver(
+        (es) =>
+          es.forEach((e) => {
+            if (e.isIntersecting) {
+              const d = +e.target.dataset.delay || 0;
+              e.target.style.transitionDelay = `${d * 0.12}s`;
+              e.target.classList.add("in");
+              io.unobserve(e.target);
+            }
+          }),
+        { threshold: 0.12 },
+      );
+      $$(".reveal").forEach((el) => io.observe(el));
+
+      const ioNum = new IntersectionObserver(
+        (es) =>
+          es.forEach((e) => {
+            if (!e.isIntersecting) return;
+            ioNum.unobserve(e.target);
+            const el = e.target,
+              end = +el.dataset.count,
+              suf = el.dataset.suffix || "",
+              t0 = performance.now(),
+              dur = 1300;
+            (function step(t) {
+              const k = Math.min((t - t0) / dur, 1);
+              el.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))) + suf;
+              if (k < 1) requestAnimationFrame(step);
+            })(t0);
+          }),
+        { threshold: 0.6 },
+      );
+      $$("[data-count]").forEach((el) => ioNum.observe(el));
+
+      setTimeout(() => {
+        $("#waTip").classList.add("show");
+        setTimeout(() => $("#waTip").classList.remove("show"), 3600);
+      }, 2400);
+      $("#year").textContent = new Date().getFullYear();
+
+      /* ================= Marquee ================= */
+      (function () {
+        const ast = `<svg class="mq-ast" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6M19.8 4.2L4.2 19.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`;
+        const html = MQ.map(
+          (t) => `<span class="mq-item">${t}</span>${ast}`,
+        ).join("");
+        $("#mqA").innerHTML = html;
+        $("#mqB").innerHTML = html;
+      })();
+
+      /* ================= Lista de habitaciones (índice editorial) ================= */
+      const minRate = (r) => Math.min(...Object.values(r.rates));
+      $("#roomsList").innerHTML = ROOMS.map(
+        (r) => `
+  <li class="room-row" data-room="${r.id}" tabindex="0" role="button" aria-label="Ver ${r.name}">
+    <span class="r-num">${r.num}</span>
+    <h3 class="r-name serif">${r.name}</h3>
+    <span class="r-specs">${r.short} · hasta ${r.capMax} huéspedes</span>
+    <span class="r-price">desde <b>${fmt.format(minRate(r))}</b></span>
+    <span class="r-arrow">${icon("arrow-up-right")}</span>
+  </li>`,
+      ).join("");
+
+      /* precarga para el follower: solo se activa si la foto existe */
+      ROOMS.forEach((r) => {
+        const i = new Image();
+        i.onload = () => (r.imgOk = true);
+        i.src = r.gal[0].src;
+      });
+
+      /* imagen que persigue al cursor */
+      const follower = $("#roomFollower"),
+        fImg = follower.querySelector("img");
+      if (matchMedia("(pointer:fine)").matches) {
+        let tx = 0,
+          ty = 0,
+          fx = 0,
+          fy = 0,
+          fOn = false;
+        addEventListener("pointermove", (e) => {
+          tx = e.clientX;
+          ty = e.clientY;
+        });
+        $("#roomsList").addEventListener("pointerover", (e) => {
+          const row = e.target.closest(".room-row");
+          if (!row) return;
+          const room = ROOMS.find((r) => r.id === row.dataset.room);
+          if (!room.imgOk) return;
+          if (fImg.dataset.src !== room.gal[0].src) {
+            fImg.src = room.gal[0].src;
+            fImg.dataset.src = room.gal[0].src;
+          }
+          if (!fOn) {
+            fx = tx;
+            fy = ty;
+          }
+          fOn = true;
+          follower.classList.add("on");
+        });
+        $("#roomsList").addEventListener("pointerleave", () => {
+          fOn = false;
+          follower.classList.remove("on");
+        });
+        addEventListener(
+          "scroll",
+          () => {
+            if (fOn) {
+              fOn = false;
+              follower.classList.remove("on");
+            }
+          },
+          { passive: true },
+        );
+        (function loop() {
+          fx += (tx - fx) * 0.14;
+          fy += (ty - fy) * 0.14;
+          const rot = Math.max(-9, Math.min(9, (tx - fx) * 0.06));
+          const px = tx > innerWidth - 360 ? tx - 330 : tx + 30;
+          follower.style.transform = `translate(${px}px,${fy - 190}px) rotate(${rot}deg)`;
+          requestAnimationFrame(loop);
+        })();
+      }
+
+      /* ================= Modal de habitación ================= */
+      const modal = $("#roomModal");
+      let currentRoom = null;
+      function openRoom(id) {
+        const r = ROOMS.find((x) => x.id === id);
+        currentRoom = r;
+        setSlotImg($("#rmImgA"), $("#slotA"), r.gal[0].src, r.gal[0].label);
+        setSlotImg($("#rmImgB"), $("#slotB"), r.gal[1].src, r.gal[1].label);
+        $("#phA").textContent = r.gal[0].label;
+        $("#phB").textContent = r.gal[1].label;
+        $("#rmNum").textContent = `Habitación ${r.num}`;
+        $("#rmName").textContent = r.name;
+        $("#rmView").textContent = r.view;
+        $("#rmDesc").textContent = r.desc;
+        $("#rmAmen").innerHTML = r.feats
+          .map(([ic, l]) => `<li>${icon(ic)}${l}</li>`)
+          .join("");
+        $("#rmSpecs").textContent = r.specs;
+        $("#rmRates tbody").innerHTML = r.rateRows
+          .map(([k, v]) => `<tr><th>${k}</th><td>${fmt.format(v)}</td></tr>`)
+          .join("");
+        $("#rmPrice").textContent = fmt.format(minRate(r));
+        modal.classList.add("open");
+        modal.setAttribute("aria-hidden", "false");
+        lock(true);
+        follower.classList.remove("on");
+        $(".room-close").focus();
+        lucide.createIcons();
+      }
+      const closeModal = () => {
+        modal.classList.remove("open");
+        modal.setAttribute("aria-hidden", "true");
+        lock(false);
+      };
+      $$("#roomModal [data-close]").forEach((el) =>
+        el.addEventListener("click", closeModal),
+      );
+      $$(".room-row").forEach((row) => {
+        row.addEventListener("click", () => openRoom(row.dataset.room));
+        row.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openRoom(row.dataset.room);
+          }
+        });
+      });
+      addEventListener("keydown", (e) => {
+        if (e.key !== "Escape") return;
+        if (modal.classList.contains("open")) closeModal();
+        else if ($("#lb").classList.contains("open")) lbClose();
+        else if (overlay.classList.contains("open")) closeMenu();
+      });
+
+      /* ================= Galerías: strips + Chajarí + lightbox ================= */
+      $("#galExteriores").innerHTML = GALS.exteriores
+        .map(
+          (it) => `
+  <figure class="gcard">
+    <div class="slot"><img data-slot src="${it.src}" alt="${it.label}" loading="lazy">
+      <div class="slot-ph">${icon("image")}<span>${it.label}</span><small>Foto pendiente</small></div>
+    </div><p>${it.label}</p>
+  </figure>`,
+        )
+        .join("");
+      $("#galComunes").innerHTML = GALS.comunes
+        .map(
+          (it) => `
+  <figure class="gcard">
+    <div class="slot"><img data-slot src="${it.src}" alt="${it.label}" loading="lazy">
+      <div class="slot-ph">${icon("image")}<span>${it.label}</span><small>Foto pendiente</small></div>
+    </div><p>${it.label}</p>
+  </figure>`,
+        )
+        .join("");
+      $("#townTrack").innerHTML = GALS.chajari
+        .map(
+          (t) => `
+  <article class="exp" style="--w:${t.w}px;--ar:${t.ar}">
+    <div class="slot" data-lbidx="${GALS.chajari.indexOf(t)}">
+      <img data-slot src="${t.src}" alt="${t.label}" loading="lazy" draggable="false">
+      <div class="slot-ph">${icon("image")}<span>${t.label}</span><small>Bloque: Chajarí · pendiente</small></div>
+    </div>
+    <div class="exp-meta"><div><h3 class="serif">${t.title}</h3><p>${t.p}</p></div>
+      <div class="exp-tags">${t.tags.map((x) => `<span>${x}</span>`).join("")}</div></div>
+  </article>`,
+        )
+        .join("");
+
+      bindSlots();
+      lucide.createIcons();
+      $$(".reveal").forEach((el) => io.observe(el));
+
+      /* lightbox */
+      const lb = $("#lb");
+      let lbItems = [],
+        lbIdx = 0;
+      function lbShow() {
+        const it = lbItems[lbIdx],
+          img = $("#lbImg"),
+          ph = $("#lbPh");
+        ph.classList.remove("on");
+        img.style.display = "";
+        img.onerror = () => {
+          img.style.display = "none";
+          $("#lbPhLabel").textContent = it.label;
+          ph.classList.add("on");
+        };
+        img.onload = () => {
+          img.style.display = "";
+        };
+        img.src = it.src;
+        img.alt = it.label;
+        $("#lbLabel").textContent = it.label;
+        $("#lbCount").textContent = `${lbIdx + 1} / ${lbItems.length}`;
+      }
+      function lbOpen(items, i = 0) {
+        lbItems = items;
+        lbIdx = i;
+        lbShow();
+        lb.classList.add("open");
+        lb.setAttribute("aria-hidden", "false");
+        lock(true);
+      }
+      function lbClose() {
+        lb.classList.remove("open");
+        lb.setAttribute("aria-hidden", "true");
+        lock(false);
+      }
+      $("#lbPrev").addEventListener("click", () => {
+        lbIdx = (lbIdx - 1 + lbItems.length) % lbItems.length;
+        lbShow();
+      });
+      $("#lbNext").addEventListener("click", () => {
+        lbIdx = (lbIdx + 1) % lbItems.length;
+        lbShow();
+      });
+      $$("[data-lbclose]").forEach((el) =>
+        el.addEventListener("click", lbClose),
+      );
+      $("#roomMedia").addEventListener("click", () => {
+        if (currentRoom) lbOpen(currentRoom.gal);
+      });
+      $("#panoSlot").addEventListener("click", () =>
+        lbOpen([{ src: R("panoramica"), label: "Fachada y accesos" }]),
+      );
+      $$(".gcard .slot").forEach((el) => {
+        el.addEventListener("click", () => {
+          const strip = el.closest(".strip");
+          const gc = el.closest(".gcard");
+          const key = strip.id === "galExteriores" ? "exteriores" : "comunes";
+          lbOpen(GALS[key], [...strip.children].indexOf(gc));
+        });
+      });
+      $("#townTrack").addEventListener("click", (e) => {
+        const s = e.target.closest("[data-lbidx]");
+        if (!s) return;
+        if (dragMoved > 8) {
+          dragMoved = 0;
+          return;
+        }
+        lbOpen(GALS.chajari, +s.dataset.lbidx);
+      });
+      addEventListener("keydown", (e) => {
+        if (!lb.classList.contains("open")) return;
+        if (e.key === "ArrowLeft") $("#lbPrev").click();
+        if (e.key === "ArrowRight") $("#lbNext").click();
+      });
+
+      /* ================= Arrastre de tiras y carrusel ================= */
+      let dragMoved = 0;
+      function makeDraggable(el) {
+        let down = false,
+          sx = 0,
+          ss = 0;
+        el.addEventListener("pointerdown", (e) => {
+          if (e.pointerType === "touch") return;
+          down = true;
+          dragMoved = 0;
+          sx = e.clientX;
+          ss = el.scrollLeft;
+          el.classList.add("dragging");
+          el.setPointerCapture(e.pointerId);
+        });
+        el.addEventListener("pointermove", (e) => {
+          if (!down) return;
+          const dx = e.clientX - sx;
+          dragMoved = Math.max(dragMoved, Math.abs(dx));
+          el.scrollLeft = ss - dx;
+        });
+        ["pointerup", "pointercancel"].forEach((ev) =>
+          el.addEventListener(ev, () => {
+            down = false;
+            el.classList.remove("dragging");
+          }),
+        );
+      }
+      [$("#townTrack"), $("#galExteriores"), $("#galComunes")].forEach(
+        makeDraggable,
+      );
+      $("#expPrev").addEventListener("click", () =>
+        $("#townTrack").scrollBy({ left: -460, behavior: "smooth" }),
+      );
+      $("#expNext").addEventListener("click", () =>
+        $("#townTrack").scrollBy({ left: 460, behavior: "smooth" }),
+      );
+
+      /* ================= Simulador / motor de cotización ================= */
+      $("#roomRadios").innerHTML = ROOMS.map(
+        (r, i) => `
+  <label class="rr">
+    <input type="radio" name="room" value="${r.id}" ${i === 0 ? "checked" : ""}>
+    <span class="rr-name serif">${r.name}</span>
+    <span class="rr-price">desde ${fmt.format(minRate(r))} / noche</span>
+    <span class="rr-dot" aria-hidden="true"></span>
+  </label>`,
+      ).join("");
+
+      const checkin = $("#checkin"),
+        checkout = $("#checkout"),
+        quoteEl = $("#quote"),
+        errEl = $("#bError");
+      const gNum = $("#guestCount");
+      let guests = 2,
+        mod = "efectivo";
+      const selRoom = () =>
+        ROOMS.find(
+          (r) =>
+            r.id === document.querySelector("input[name=room]:checked").value,
+        );
+      const today = new Date();
+      checkin.min = iso(today);
+      checkout.min = iso(today);
+
+      checkin.addEventListener("change", () => {
+        if (checkin.value) {
+          const min = parseD(checkin.value);
+          min.setDate(min.getDate() + 1);
+          checkout.min = iso(min);
+          if (checkout.value && parseD(checkout.value) <= parseD(checkin.value))
+            checkout.value = "";
+        }
+        calc();
+      });
+      checkout.addEventListener("change", calc);
+
+      function renderGuests() {
+        const r = selRoom();
+        gNum.textContent = guests;
+        $("#guestMinus").disabled = guests <= r.capMin;
+        $("#guestPlus").disabled = guests >= r.capMax;
+        $("#capHint").textContent =
+          `${r.name} acomoda ${r.capMin === r.capMax ? r.capMax : `de ${r.capMin} a ${r.capMax}`} huéspede${r.capMax > 1 ? "s" : ""}.`;
+      }
+      $("#guestMinus").addEventListener("click", () => {
+        const r = selRoom();
+        if (guests > r.capMin) {
+          guests--;
+          renderGuests();
+          calc();
+        }
+      });
+      $("#guestPlus").addEventListener("click", () => {
+        const r = selRoom();
+        if (guests < r.capMax) {
+          guests++;
+          renderGuests();
+          calc();
+        }
+      });
+      $$("input[name=room]").forEach((r) =>
+        r.addEventListener("change", () => {
+          const room = selRoom();
+          if (guests < room.capMin) {
+            guests = room.capMin;
+            toast(`${room.name} se abona desde ${guests} personas.`, "users");
+          }
+          if (guests > room.capMax) {
+            guests = room.capMax;
+            toast(
+              `Ajustamos los huéspedes a ${guests} para ${room.name}.`,
+              "users",
+            );
+          }
+          renderGuests();
+          calc();
+        }),
+      );
+      $$("#modChips .mod-chip").forEach((ch) =>
+        ch.addEventListener("click", () => {
+          $$("#modChips .mod-chip").forEach((c) =>
+            c.classList.remove("active"),
+          );
+          ch.classList.add("active");
+          mod = ch.dataset.mod;
+          calc();
+        }),
+      );
+
+      function calc() {
+        errEl.textContent = "";
+        const r = selRoom();
+        if (!checkin.value || !checkout.value) {
+          quoteEl.innerHTML = `<p class="b-title">Desglose en vivo</p><div class="q-empty">${icon("calendar-days")}Elige tus fechas para ver el desglose.</div>`;
+          lucide.createIcons();
+          return;
+        }
+        const dIn = parseD(checkin.value),
+          dOut = parseD(checkout.value);
+        const nights = Math.round((dOut - dIn) / 864e5);
+        if (nights < 1) {
+          errEl.textContent = "La salida debe ser posterior a la llegada.";
+          quoteEl.innerHTML = `<p class="b-title">Desglose en vivo</p><div class="q-empty">${icon("calendar-x")}Revisa tus fechas.</div>`;
+          lucide.createIcons();
+          return;
+        }
+        const rate = r.rates[guests] ?? r.rates[r.capMin];
+        const base = rate * nights;
+        const pct = mod === "efectivo" ? (nights >= 3 ? 10 : 7) : 0;
+        const disc = Math.round((base * pct) / 100),
+          total = base - disc;
+        const sena = Math.round(total * 0.25),
+          saldo = total - sena;
+        const modName = {
+          efectivo: "Efectivo",
+          transferencia: "Transferencia",
+          financiamiento: "Financiamiento Mainumby",
+        }[mod];
+        quoteEl.innerHTML = `<p class="b-title">Desglose en vivo — ${r.name}</p>
+    <div class="q-rows">
+      <div class="q-row"><span>Tarifa por noche (${guests} pax)</span><span>${fmt.format(rate)}</span></div>
+      <div class="q-row"><span>${nights} noche${nights > 1 ? "s" : ""}</span><span>${fmt.format(base)}</span></div>
+      ${
+        pct
+          ? `<div class="q-row disc"><span>Descuento efectivo (${pct}% — ${nights >= 3 ? "3 noches o más" : "menos de 3 noches"})</span><span>−${fmt.format(disc)}</span></div>`
+          : `<div class="q-row"><span>Modalidad</span><span>${modName}</span></div>`
+      }
+      <div class="q-row"><span>Total de la estadía</span><span>${fmt.format(total)}</span></div>
+    </div>
+    <div class="q-sena"><span>${mod === "financiamiento" ? "Primer pago sugerido (25%)" : "Seña para confirmar (25%)"}</span><span>${fmt.format(sena)}</span></div>
+    <p class="q-hint">${
+      mod === "financiamiento"
+        ? `Saldo: ${fmt.format(saldo)} en transferencias parciales antes del ingreso, con comprobante y saldo en cada pago.`
+        : `Saldo al ingreso: ${fmt.format(saldo)}.${mod !== "efectivo" ? " El 7% u 10% aplica solo abonando en efectivo." : ""}`
+    }</p>`;
+      }
+      renderGuests();
+      calc();
+
+      /* Cargar simulación en el formulario */
+      $("#simLoad").addEventListener("click", () => {
+        const r = selRoom();
+        if (
+          !checkin.value ||
+          !checkout.value ||
+          parseD(checkout.value) <= parseD(checkin.value)
+        ) {
+          errEl.textContent = "Revisa tus fechas antes de continuar.";
+          quoteEl.classList.add("shake");
+          setTimeout(() => quoteEl.classList.remove("shake"), 450);
+          toast("Revisa las fechas de tu estadía.", "calendar-x");
+          return;
+        }
+        $("#fCat").value = r.id;
+        fillFPax();
+        $("#fPax").value = Math.min(guests, +$("#fPax").value || guests);
+        $("#fMod").value = mod;
+        if (!$("#fIn").value) $("#fIn").value = checkin.value;
+        if (!$("#fOut").value) $("#fOut").value = checkout.value;
+        const totalTxt =
+          quoteEl.querySelector(".q-total span:last-child")?.textContent || "";
+        const sum = `Simulación: ${r.name}, ${guests} personas, ${Math.round((parseD(checkout.value) - parseD(checkin.value)) / 864e5)} noche(s), modalidad ${mod}. Total estimado ${totalTxt}.`;
+        const msg = $("#fMsg");
+        msg.value = msg.value.trim() ? msg.value.trim() + "\n\n" + sum : sum;
+        $("#consulta").scrollIntoView({ behavior: "smooth" });
+        toast(
+          "Cargamos la simulación en tu consulta. Revisá y enviá.",
+          "calculator",
+        );
+      });
+
+      /* CTA del modal → preselecciona en el simulador */
+      $("#rmCta").addEventListener("click", () => {
+        const id = currentRoom.id;
+        closeModal();
+        const radio = document.querySelector(`input[name=room][value="${id}"]`);
+        radio.checked = true;
+        radio.dispatchEvent(new Event("change", { bubbles: true }));
+        $("#estadia").scrollIntoView({ behavior: "smooth" });
+        toast(
+          `${currentRoom.name} seleccionada. Elige tus fechas.`,
+          "bed-double",
+        );
+      });
+
+      /* Beneficio Financiamiento → activa modalidad y baja al simulador */
+      $$("[data-prefin]").forEach((b) =>
+        b.addEventListener("click", () => {
+          $$("#modChips .mod-chip").forEach((c) =>
+            c.classList.toggle("active", c.dataset.mod === "financiamiento"),
+          );
+          mod = "financiamiento";
+          calc();
+          $("#estadia").scrollIntoView({ behavior: "smooth" });
+          toast(
+            "Financiamiento Mainumby seleccionado en el simulador.",
+            "hand-coins",
+          );
+        }),
+      );
+
+      /* ================= Formulario → correo / WhatsApp / copiar + ticket ================= */
+      const fIn = $("#fIn"),
+        fOut = $("#fOut");
+      fIn.min = iso(today);
+      fOut.min = iso(today);
+      fIn.addEventListener("change", () => {
+        if (fIn.value) {
+          const min = parseD(fIn.value);
+          min.setDate(min.getDate() + 1);
+          fOut.min = iso(min);
+          if (fOut.value && parseD(fOut.value) <= parseD(fIn.value))
+            fOut.value = "";
+        }
+      });
+      function fillFPax() {
+        $("#fPax").innerHTML = [1, 2, 3, 4, 5]
+          .map(
+            (n) =>
+              `<option value="${n}">${n} persona${n > 1 ? "s" : ""}</option>`,
+          )
+          .join("");
+      }
+      fillFPax();
+      $("#fPax").value = "2";
+      $("#fCat").addEventListener("change", () => {
+        const r = ROOMS.find((x) => x.id === $("#fCat").value);
+        if (+$("#fPax").value < r.capMin) {
+          $("#fPax").value = String(r.capMin);
+          toast(`${r.name} se abona desde ${r.capMin} personas.`, "users");
+        }
+        if (+$("#fPax").value > r.capMax) {
+          $("#fPax").value = String(r.capMax);
+          toast(`${r.name} acomoda hasta ${r.capMax} personas.`, "users");
+        }
+      });
+
+      function buildText() {
+        const v = (id) => $(id).value.trim();
+        const lines = [
+          "¡Hola Hotel Mainumby! Quiero hacer la siguiente consulta:",
+          "",
+          `• Nombre y apellido: ${v("#fName") || "—"}`,
+          `• Email: ${v("#fEmail") || "—"}`,
+          `• Teléfono/WhatsApp: ${v("#fPhone") || "—"}`,
+          `• Fecha de ingreso: ${v("#fIn") ? cap1(fmtDate.format(parseD(v("#fIn")))) : "a definir"}`,
+          `• Fecha de salida: ${v("#fOut") ? cap1(fmtDate.format(parseD(v("#fOut")))) : "a definir"}`,
+          `• Habitación: ${ROOMS.find((r) => r.id === v("#fCat")).name}`,
+          `• Personas: ${v("#fPax")}`,
+          `• Modalidad de pago: ${$("#fMod").selectedOptions[0].textContent}`,
+        ];
+        if (v("#fIn") && v("#fOut")) {
+          const n = Math.round(
+            (parseD(v("#fOut")) - parseD(v("#fIn"))) / 864e5,
+          );
+          if (n > 0) lines.push(`• Noches: ${n}`);
+          if (n < 1)
+            lines.push(
+              "• (Atención: la fecha de salida es anterior o igual a la de ingreso)",
+            );
+        }
+        if (v("#fMsg")) lines.push(`• Mensaje: ${v("#fMsg")}`);
+        lines.push("", "Enviado desde la web de Hotel Mainumby.");
+        return lines.join("\n");
+      }
+      function validate() {
+        if (
+          !$("#fName").value.trim() ||
+          !$("#fEmail").value.trim() ||
+          !$("#fEmail").value.includes("@")
+        ) {
+          toast("Completá al menos tu nombre y un email válido.", "info");
+          const fc = $("#formCard");
+          fc.classList.add("shake");
+          setTimeout(() => fc.classList.remove("shake"), 450);
+          return false;
+        }
+        return true;
+      }
+      function submitQuery(channel) {
+        if (!validate()) return null;
+        const v = (id) => $(id).value.trim();
+        const r = ROOMS.find((x) => x.id === v("#fCat"));
+        let nights = null,
+          total = null,
+          sena = null;
+        if (v("#fIn") && v("#fOut")) {
+          nights = Math.round((parseD(v("#fOut")) - parseD(v("#fIn"))) / 864e5);
+          if (nights > 0) {
+            const modV = $("#fMod").value,
+              rate =
+                r.rates[Math.min(Math.max(+v("#fPax"), r.capMin), r.capMax)];
+            const base = rate * nights,
+              pct = modV === "efectivo" ? (nights >= 3 ? 10 : 7) : 0;
+            total = Math.round(base) - Math.round((base * pct) / 100);
+            sena = Math.round(total * 0.25);
+          }
+        }
+        const ref =
+          "HM-" +
+          Array.from(
+            { length: 5 },
+            () =>
+              "ABCDEFGHJKMNPQRSTUVWXYZ23456789"[Math.floor(Math.random() * 31)],
+          ).join("");
+        if (channel === "mail") {
+          const nombre = v("#fName").split(" ")[0];
+          location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(`Consulta desde la web — ${nombre}`)}&body=${encodeURIComponent(buildText())}`;
+          toast("Abrimos tu correo con la consulta lista para enviar.", "mail");
+        }
+        if (channel === "wa") {
+          open(
+            `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(buildText())}`,
+            "_blank",
+          );
+          toast("Abrimos WhatsApp con tu consulta armada.", "wa");
+        }
+        if (channel === "copy") {
+          navigator.clipboard
+            .writeText(buildText())
+            .then(() =>
+              toast("Consulta copiada. Pegala donde quieras.", "copy"),
+            )
+            .catch(() => {
+              const ta = document.createElement("textarea");
+              ta.value = buildText();
+              document.body.appendChild(ta);
+              ta.select();
+              document.execCommand("copy");
+              ta.remove();
+              toast("Consulta copiada.", "copy");
+            });
+        }
+        return { ref, r, nights, total, sena };
+      }
+      function showTicket(d) {
+        const v = (id) => $(id).value.trim();
+        const ticket = document.createElement("div");
+        ticket.className = "ticket";
+        const modName = $("#fMod").selectedOptions[0].textContent;
+        ticket.innerHTML = `
+    <div class="t-band"><span class="label">Consulta registrada</span><span class="t-ref">${d.ref}</span></div>
+    <div class="t-body">
+      <h3 class="serif">${d.r.name}${d.nights ? ` · ${d.nights} noche${d.nights > 1 ? "s" : ""}` : ""}</h3>
+      <dl class="t-dl">
+        <dt>Huésped</dt><dd>${v("#fName")}</dd>
+        <dt>Email</dt><dd>${v("#fEmail")}</dd>
+        <dt>Personas</dt><dd>${v("#fPax")}</dd>
+        <dt>Llegada</dt><dd>${v("#fIn") ? cap1(fmtDate.format(parseD(v("#fIn")))) : "a definir"}</dd>
+        <dt>Salida</dt><dd>${v("#fOut") ? cap1(fmtDate.format(parseD(v("#fOut")))) : "a definir"}</dd>
+        <dt>Modalidad</dt><dd>${modName}</dd>
+        ${d.total ? `<dt>Total estimado</dt><dd>${fmt.format(d.total)}</dd>` : ""}
+        ${d.sena ? `<dt>${$("#fMod").value === "financiamiento" ? "Primer pago sugerido (25%)" : "Seña (25%)"}</dt><dd>${fmt.format(d.sena)}</dd>` : ""}
+      </dl>
+      <p class="t-note">Guardá tu referencia <b>${d.ref}</b>: te va a servir en cualquier consulta. Para agilizar el ingreso, podés enviarnos ya tus datos de <b>pre check-in</b> (nombre completo, DNI, email y celular) por WhatsApp.</p>
+      <div class="t-actions">
+        <button type="button" class="btn btn-gold" id="tWa">${waIcon()}Enviar por WhatsApp</button>
+        <button type="button" class="btn btn-ghost" id="tCopy">${icon("copy")}Copiar consulta</button>
+        <button type="button" class="btn btn-ghost" id="tNew">${icon("plus")}Nueva consulta</button>
+      </div>
+    </div>`;
+        const form = $("#queryForm");
+        form.style.display = "none";
+        $("#formCard").appendChild(ticket);
+        lucide.createIcons();
+        ticket.scrollIntoView({ behavior: "smooth", block: "center" });
+        ticket
+          .querySelector("#tWa")
+          .addEventListener("click", () => submitQuery("wa"));
+        ticket
+          .querySelector("#tCopy")
+          .addEventListener("click", () => submitQuery("copy"));
+        ticket.querySelector("#tNew").addEventListener("click", () => {
+          ticket.remove();
+          form.style.display = "";
+          form.reset();
+          fillFPax();
+          $("#fPax").value = "2";
+          toast("Listo para una nueva consulta.");
+        });
+      }
+      $("#queryForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const d = submitQuery("mail");
+        if (d) showTicket(d);
+      });
+      $("#fWa").addEventListener("click", () => submitQuery("wa"));
+      $("#fCopy").addEventListener("click", () => submitQuery("copy"));
+
+      /* iconos finales */
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
