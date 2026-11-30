@@ -548,7 +548,11 @@
       .hero-title .hl {
         display: block;
         overflow: hidden;
-        padding-bottom: 0.06em;
+        padding-bottom: 0.26em;
+        margin-bottom: -0.2em;
+      }
+      .hero-title .hl:last-child {
+        margin-bottom: 0;
       }
       .hero-title .hl-in {
         display: block;
@@ -932,7 +936,7 @@
           grid-template-columns: 1fr;
         }
         .place-data {
-          grid-template-columns: 1fr 1fr;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
         }
         .pd:nth-child(3) {
           border-left: none;
@@ -940,6 +944,20 @@
         }
         .place-pano .slot {
           aspect-ratio: 4/3;
+        }
+      }
+      @media (max-width: 480px) {
+        .place-data {
+          grid-template-columns: 1fr;
+        }
+        .pd,
+        .pd:nth-child(3) {
+          border-left: none;
+          padding: 16px 0;
+          border-top: 1px solid var(--line);
+        }
+        .pd:first-child {
+          border-top: none;
         }
       }
 
@@ -1749,6 +1767,39 @@
         gap: 16px;
         margin-top: 34px;
         align-items: end;
+      }
+      .booking > * {
+        min-width: 0;
+      }
+      @media (max-width: 640px) {
+        .b-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .b-grid .b-field:last-child {
+          grid-column: 1/-1;
+        }
+        .rr {
+          flex-wrap: wrap;
+          gap: 2px 12px;
+        }
+        .rr-name {
+          flex: 1 1 100%;
+          font-size: 18px;
+        }
+        .rr-price {
+          flex: 1;
+          white-space: normal;
+          font-size: 13px;
+        }
+        .mod-chip {
+          padding: 10px 16px;
+          font-size: 12.5px;
+        }
+      }
+      @media (max-width: 460px) {
+        .b-grid {
+          grid-template-columns: 1fr;
+        }
       }
       .b-field label {
         display: block;
