@@ -1561,6 +1561,35 @@
         gap: 18px;
         align-items: center;
       }
+      .ben-viajero {
+        grid-column: 1/-1;
+        background: linear-gradient(
+          120deg,
+          rgba(217, 164, 65, 0.12),
+          rgba(241, 234, 218, 0.03)
+        );
+        border-color: rgba(217, 164, 65, 0.5);
+      }
+      .ben-viajero .row {
+        flex: 1 1 420px;
+        align-items: flex-start;
+      }
+      .ben-viajero .row > div:last-child {
+        min-width: 0;
+      }
+      .viajero-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 14px;
+      }
+      .viajero-tags span {
+        border: 1px solid var(--line-dark);
+        border-radius: 999px;
+        padding: 6px 12px;
+        font-size: 12px;
+        color: rgba(241, 234, 218, 0.8);
+      }
       .ben-ico {
         width: 48px;
         height: 48px;
@@ -1967,6 +1996,9 @@
         font-weight: 500;
       }
       .q-row.disc span:last-child {
+        color: var(--clay);
+      }
+      .q-row.recargo span:last-child {
         color: var(--clay);
       }
       .q-total {
@@ -2992,7 +3024,7 @@
           </div>
           <div class="stat">
             <span class="n" data-count="25" data-suffix="%">0</span
-            ><span class="label">Seña que confirma tu reserva</span>
+            ><span class="label">Seña o primer pago</span>
           </div>
         </div>
       </section>
@@ -3104,6 +3136,10 @@
             Tarifas por noche en pesos argentinos. Amenities de cortesía: jabón
             y shampoo dúo, con reposición según solicitud en Standard y
             reposición diaria en Superior y Premium.
+            <br />
+            Formas de pago: efectivo (7% o 10% de descuento según noches),
+            transferencia con seña del 25%, Financiamiento Mainumby o tarjeta de
+            crédito en hasta 3 cuotas (12% de recargo).
           </p>
 
           <div class="comp-wrap reveal">
@@ -3272,7 +3308,8 @@
               <div class="ben-ico"><i data-lucide="badge-percent"></i></div>
               <h3>Descuento por pago en efectivo</h3>
               <p class="sub">
-                Abonando la estadía en efectivo, el descuento se aplica solo:
+                Abonando la estadía en efectivo, el descuento se aplica sobre la
+                tarifa base:
               </p>
               <div class="cash-nums">
                 <div class="cash-box">
@@ -3285,6 +3322,48 @@
               <div class="ben-act">
                 <a class="link-wa" href="#estadia"
                   >Simulalo en el paso 05 <i data-lucide="arrow-down-right"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="ben reveal">
+              <div class="ben-ico"><i data-lucide="landmark"></i></div>
+              <h3>Transferencia o seña del 25%</h3>
+              <p class="sub">
+                Confirmá tu reserva tradicional con el 25% del total por
+                transferencia bancaria. El saldo se abona al ingreso.
+              </p>
+              <div class="cash-nums">
+                <div class="cash-box">
+                  <b>25%</b><span>para confirmar tu reserva</span>
+                </div>
+              </div>
+              <div class="ben-act">
+                <a class="link-wa" href="#estadia"
+                  >Simular la seña <i data-lucide="arrow-down-right"></i
+                ></a>
+              </div>
+            </article>
+
+            <article class="ben reveal">
+              <div class="ben-ico"><i data-lucide="credit-card"></i></div>
+              <h3>Tarjeta de crédito en hasta 3 cuotas</h3>
+              <p class="sub">
+                Pagá la estadía con tarjeta y distribuila en hasta 3 cuotas. Se
+                aplica un 12% de recargo sobre el total de la estadía.
+              </p>
+              <div class="cash-nums">
+                <div class="cash-box">
+                  <b>12%</b><span>recargo sobre el total</span>
+                </div>
+                <div class="cash-box">
+                  <b>3</b><span>cuotas disponibles</span>
+                </div>
+              </div>
+              <div class="ben-act">
+                <a class="link-wa" href="#estadia"
+                  >Ver cuotas en el simulador
+                  <i data-lucide="arrow-down-right"></i
                 ></a>
               </div>
             </article>
@@ -3318,6 +3397,44 @@
                 <a href="#" class="link-wa wa-link" data-ctx="alianzas"
                   >Pedir el detalle de beneficios</a
                 >
+              </div>
+            </article>
+
+            <article class="ben ben-wide ben-viajero reveal">
+              <div class="row">
+                <div class="ben-ico"><i data-lucide="briefcase"></i></div>
+                <div>
+                  <span class="fin-badge"
+                    ><i data-lucide="badge-check"></i>Tarifa viajante</span
+                  >
+                  <h3>Viajás por trabajo: tarifa especial</h3>
+                  <p class="sub">
+                    Contamos con tarifas especiales para viajantes y huéspedes
+                    por trabajo. Sumá un pre check-in ágil con nombre completo,
+                    DNI, email y celular para ingresar sin demoras.
+                  </p>
+                  <div class="viajero-tags">
+                    <span>Tarifa especial para viajantes</span>
+                    <span>Pre check-in ágil</span>
+                    <span>Consultá disponibilidad</span>
+                  </div>
+                </div>
+              </div>
+              <div class="ben-act" style="margin-top: 0">
+                <a href="#" class="btn btn-gold wa-link" data-ctx="viajante"
+                  ><svg
+                    class="lucide wa-ico"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    stroke="none"
+                    aria-hidden="true"
+                  >
+                    <use href="#ico-wa" /></svg
+                  >Consultar por WhatsApp</a
+                >
+                <button type="button" class="btn btn-ghost" id="preViajero">
+                  <i data-lucide="clipboard-list"></i>Precargar consulta
+                </button>
               </div>
             </article>
 
@@ -3387,9 +3504,9 @@
             </div>
             <h2 class="sec-title">Calculá tu estadía <em>en segundos</em></h2>
             <p class="sec-sub">
-              Elegí categoría, fechas y personas: el desglose se calcula en
-              vivo, con el descuento por efectivo y la seña del 25%. Después
-              cargamos todo en tu consulta.
+              Elegí categoría, fechas, personas y forma de pago: el desglose se
+              calcula en vivo, con el descuento por efectivo, la seña del 25% o
+              el recargo de tarjeta. Después cargamos todo en tu consulta.
             </p>
           </div>
           <div class="booking reveal">
@@ -3436,10 +3553,10 @@
                   class="mod-chip active"
                   data-mod="efectivo"
                 >
-                  Efectivo (con descuento)
+                  Efectivo (7% o 10% menos)
                 </button>
                 <button type="button" class="mod-chip" data-mod="transferencia">
-                  Transferencia
+                  Transferencia / seña 25%
                 </button>
                 <button
                   type="button"
@@ -3447,6 +3564,9 @@
                   data-mod="financiamiento"
                 >
                   Financiamiento Mainumby
+                </button>
+                <button type="button" class="mod-chip" data-mod="tarjeta">
+                  Tarjeta de crédito (3 cuotas · 12%)
                 </button>
               </div>
               <p class="mod-label b-title" style="margin-top: 22px">
@@ -3630,10 +3750,17 @@
                   <div class="field">
                     <label for="fMod">Modalidad de pago preferida</label>
                     <select id="fMod">
-                      <option value="efectivo">Efectivo con descuento</option>
-                      <option value="transferencia">Transferencia</option>
+                      <option value="efectivo">
+                        Efectivo (7% o 10% de descuento)
+                      </option>
+                      <option value="transferencia">
+                        Transferencia / seña 25%
+                      </option>
                       <option value="financiamiento">
                         Financiamiento Mainumby
+                      </option>
+                      <option value="tarjeta">
+                        Tarjeta de crédito (3 cuotas · 12%)
                       </option>
                     </select>
                   </div>
@@ -3706,9 +3833,16 @@
                 <div class="poli-row">
                   <i data-lucide="wallet"></i>
                   <div>
-                    Con el <b>25% de seña</b>, o iniciando el
+                    Con el <b>25% de seña</b> por transferencia, o iniciando el
                     <b>Financiamiento Mainumby</b>, que confirma desde el primer
                     pago.
+                  </div>
+                </div>
+                <div class="poli-row">
+                  <i data-lucide="credit-card"></i>
+                  <div>
+                    <b>Con tarjeta:</b> hasta 3 cuotas con un 12% de recargo
+                    sobre el total de la estadía.
                   </div>
                 </div>
                 <div class="poli-row">
@@ -3717,6 +3851,13 @@
                     <b>Pre check-in:</b> para agilizar tu ingreso te pedimos
                     nombre completo, DNI, email y celular. Podés enviarlos por
                     WhatsApp.
+                  </div>
+                </div>
+                <div class="poli-row">
+                  <i data-lucide="briefcase"></i>
+                  <div>
+                    <b>Viajantes:</b> consultanos por la tarifa especial para
+                    huéspedes por trabajo.
                   </div>
                 </div>
               </div>
@@ -4411,6 +4552,8 @@
             "¡Hola Hotel Mainumby! Quiero conocer los beneficios de las alianzas locales (Don Francisco All Day y Punto Vital).",
           grupos:
             "¡Hola Hotel Mainumby! Somos un grupo/delegación y queremos consultar tarifas especiales para contingentes.",
+          viajante:
+            "¡Hola Hotel Mainumby! Viajo por trabajo y quiero consultar la tarifa especial para viajantes y el pre check-in ágil.",
           ubicacion:
             "¡Hola Hotel Mainumby! Vi que están en Urquiza 1040, Chajarí. Quiero hacer una consulta.",
         };
@@ -4960,9 +5103,12 @@
         const earlyAmount = early ? media : 0;
         const lateAmount = late ? media : 0;
         const extras = earlyAmount + lateAmount;
-        const total = base - disc + extras;
+        const recargoPct = modality === "tarjeta" ? 12 : 0;
+        const recargo = Math.round(((base + extras) * recargoPct) / 100);
+        const total = base - disc + extras + recargo;
         const sena = Math.round(total * 0.25);
         const saldo = total - sena;
+        const cuota = Math.ceil(total / 3);
         return {
           rate,
           base,
@@ -4972,9 +5118,12 @@
           earlyAmount,
           lateAmount,
           extras,
+          recargoPct,
+          recargo,
           total,
           sena,
           saldo,
+          cuota,
         };
       }
 
@@ -5005,9 +5154,20 @@
         });
         const modName = {
           efectivo: "Efectivo",
-          transferencia: "Transferencia",
+          transferencia: "Transferencia / seña 25%",
           financiamiento: "Financiamiento Mainumby",
+          tarjeta: "Tarjeta de crédito",
         }[mod];
+        const pagoLinea =
+          mod === "tarjeta"
+            ? `<div class="q-sena"><span>Hasta 3 cuotas de</span><span>${fmt.format(q.cuota)}</span></div>`
+            : `<div class="q-sena"><span>${mod === "financiamiento" ? "Primer pago sugerido (25%)" : "Seña para confirmar (25%)"}</span><span>${fmt.format(q.sena)}</span></div>`;
+        const hint =
+          mod === "financiamiento"
+            ? `Saldo: ${fmt.format(q.saldo)} en transferencias parciales antes del ingreso, con comprobante y saldo en cada pago.`
+            : mod === "tarjeta"
+              ? "Total con el 12% de recargo incluido. Hasta 3 cuotas, sujeto a aprobación de la tarjeta."
+              : `Saldo al ingreso: ${fmt.format(q.saldo)}.${mod !== "efectivo" ? " El 7% u 10% aplica solo abonando en efectivo." : ""}`;
         quoteEl.innerHTML = `<p class="b-title">Desglose en vivo — ${r.name}</p>
     <div class="q-rows">
       <div class="q-row"><span>Tarifa por noche (${guests} pax)</span><span>${fmt.format(q.rate)}</span></div>
@@ -5027,14 +5187,15 @@
           ? `<div class="q-row"><span>Late check-out · media estadía</span><span>${fmt.format(q.lateAmount)}</span></div>`
           : ""
       }
+      ${
+        q.recargo
+          ? `<div class="q-row recargo"><span>Recargo tarjeta (${q.recargoPct}%)</span><span>+${fmt.format(q.recargo)}</span></div>`
+          : ""
+      }
       <div class="q-row"><span>Total de la estadía</span><span>${fmt.format(q.total)}</span></div>
     </div>
-    <div class="q-sena"><span>${mod === "financiamiento" ? "Primer pago sugerido (25%)" : "Seña para confirmar (25%)"}</span><span>${fmt.format(q.sena)}</span></div>
-    <p class="q-hint">${
-      mod === "financiamiento"
-        ? `Saldo: ${fmt.format(q.saldo)} en transferencias parciales antes del ingreso, con comprobante y saldo en cada pago.`
-        : `Saldo al ingreso: ${fmt.format(q.saldo)}.${mod !== "efectivo" ? " El 7% u 10% aplica solo abonando en efectivo." : ""}`
-    }</p>`;
+    ${pagoLinea}
+    <p class="q-hint">${hint}</p>`;
       }
       renderGuests();
       calc();
@@ -5066,8 +5227,9 @@
         });
         const modName = {
           efectivo: "Efectivo",
-          transferencia: "Transferencia",
+          transferencia: "Transferencia / seña 25%",
           financiamiento: "Financiamiento Mainumby",
+          tarjeta: "Tarjeta de crédito",
         }[mod];
         $("#fCat").value = r.id;
         fillFPax();
@@ -5077,7 +5239,18 @@
         $("#fOut").value = checkout.value;
         $("#fEarly").checked = earlyOn;
         $("#fLate").checked = lateOn;
-        const sum = `Simulación: ${r.name}, ${guests} personas, ${nights} noche(s), modalidad ${modName}. Total estimado: ${fmt.format(q.total)}. Seña (25%): ${fmt.format(q.sena)}. Early check-in: ${earlyOn ? "Sí" : "No"} · Late check-out: ${lateOn ? "Sí" : "No"}.`;
+        const pago =
+          mod === "tarjeta"
+            ? `Hasta 3 cuotas de ${fmt.format(q.cuota)} (12% de recargo incluido).`
+            : mod === "financiamiento"
+              ? `Primer pago sugerido (25%): ${fmt.format(q.sena)}; saldo ${fmt.format(q.saldo)} en transferencias parciales.`
+              : `Seña (25%): ${fmt.format(q.sena)}; saldo al ingreso: ${fmt.format(q.saldo)}.`;
+        const ajuste = q.pct
+          ? ` Descuento efectivo (${q.pct}%): −${fmt.format(q.disc)}.`
+          : q.recargo
+            ? ` Recargo tarjeta (${q.recargoPct}%): +${fmt.format(q.recargo)}.`
+            : "";
+        const sum = `Simulación: ${r.name}, ${guests} personas, ${nights} noche(s), modalidad ${modName}. Total estimado: ${fmt.format(q.total)}.${ajuste} ${pago} Early check-in: ${earlyOn ? "Sí" : "No"} · Late check-out: ${lateOn ? "Sí" : "No"}.`;
         const msg = $("#fMsg");
         msg.value = msg.value.trim() ? msg.value.trim() + "\n\n" + sum : sum;
         $("#consulta").scrollIntoView({ behavior: "smooth" });
@@ -5116,6 +5289,17 @@
           );
         }),
       );
+
+      /* Tarifa viajante → precarga el mensaje de la consulta */
+      $("#preViajero").addEventListener("click", () => {
+        const msg = $("#fMsg");
+        const texto =
+          "Consulta por tarifa viajante: viajo por trabajo y quiero conocer la tarifa especial y coordinar el pre check-in ágil (nombre completo, DNI, email y celular).";
+        msg.value = msg.value.trim() ? msg.value.trim() + "\n\n" + texto : texto;
+        $("#consulta").scrollIntoView({ behavior: "smooth" });
+        setTimeout(() => msg.focus({ preventScroll: true }), 500);
+        toast("Consulta por tarifa viajante precargada.", "briefcase");
+      });
 
       /* ================= Formulario → correo / WhatsApp / copiar + ticket ================= */
       const fIn = $("#fIn"),
@@ -5187,16 +5371,29 @@
           `• Fecha de salida: ${v("#fOut") ? cap1(fmtDate.format(parseD(v("#fOut")))) : "a definir"}`,
           `• Habitación: ${ROOMS.find((r) => r.id === v("#fCat")).name}`,
           `• Personas: ${v("#fPax")}`,
-          `• Modalidad de pago: ${$("#fMod").selectedOptions[0].textContent}`,
+          `• Modalidad de pago: ${$("#fMod").selectedOptions[0].textContent.trim()}`,
         ];
         const est = calcForm();
+        const modSel = $("#fMod").value;
         if (est) {
           if (est.nights > 0) {
             lines.push(`• Noches: ${est.nights}`);
+            if (est.pct)
+              lines.push(
+                `• Descuento efectivo (${est.pct}%): −${fmt.format(est.disc)}`,
+              );
+            if (est.recargo)
+              lines.push(
+                `• Recargo tarjeta (${est.recargoPct}%): +${fmt.format(est.recargo)}`,
+              );
             lines.push(`• Total estimado: ${fmt.format(est.total)}`);
-            lines.push(
-              `• ${$("#fMod").value === "financiamiento" ? "Primer pago sugerido (25%)" : "Seña (25%)"}: ${fmt.format(est.sena)}`,
-            );
+            if (modSel === "tarjeta") {
+              lines.push(`• Hasta 3 cuotas de: ${fmt.format(est.cuota)}`);
+            } else {
+              lines.push(
+                `• ${modSel === "financiamiento" ? "Primer pago sugerido (25%)" : "Seña (25%)"}: ${fmt.format(est.sena)}`,
+              );
+            }
           } else {
             lines.push(
               "• (Atención: la fecha de salida es anterior o igual a la de ingreso)",
@@ -5228,11 +5425,17 @@
         const v = (id) => $(id).value.trim();
         const r = ROOMS.find((x) => x.id === v("#fCat"));
         const est = calcForm();
+        const q = est && est.nights > 0 ? est : null;
         const nights = est ? est.nights : null,
-          total = est && est.nights > 0 ? est.total : null,
-          sena = est && est.nights > 0 ? est.sena : null,
-          early = est && est.nights > 0 ? est.earlyAmount : 0,
-          late = est && est.nights > 0 ? est.lateAmount : 0;
+          total = q ? q.total : null,
+          sena = q ? q.sena : null,
+          early = q ? q.earlyAmount : 0,
+          late = q ? q.lateAmount : 0,
+          pct = q ? q.pct : 0,
+          disc = q ? q.disc : 0,
+          recargo = q ? q.recargo : 0,
+          cuota = q ? q.cuota : 0,
+          mod = $("#fMod").value;
         const ref =
           "HM-" +
           Array.from(
@@ -5268,13 +5471,26 @@
               toast("Consulta copiada.", "copy");
             });
         }
-        return { ref, r, nights, total, sena, early, late };
+        return {
+          ref,
+          r,
+          nights,
+          total,
+          sena,
+          early,
+          late,
+          pct,
+          disc,
+          recargo,
+          cuota,
+          mod,
+        };
       }
       function showTicket(d) {
         const v = (id) => $(id).value.trim();
         const ticket = document.createElement("div");
         ticket.className = "ticket";
-        const modName = $("#fMod").selectedOptions[0].textContent;
+        const modName = $("#fMod").selectedOptions[0].textContent.trim();
         ticket.innerHTML = `
     <div class="t-band"><span class="label">Consulta registrada</span><span class="t-ref">${d.ref}</span></div>
     <div class="t-body">
@@ -5286,10 +5502,12 @@
         <dt>Llegada</dt><dd>${v("#fIn") ? cap1(fmtDate.format(parseD(v("#fIn")))) : "a definir"}</dd>
         <dt>Salida</dt><dd>${v("#fOut") ? cap1(fmtDate.format(parseD(v("#fOut")))) : "a definir"}</dd>
         <dt>Modalidad</dt><dd>${modName}</dd>
+        ${d.pct ? `<dt>Descuento efectivo (${d.pct}%)</dt><dd>−${fmt.format(d.disc)}</dd>` : ""}
         ${d.early ? `<dt>Early check-in (media estadía)</dt><dd>${fmt.format(d.early)}</dd>` : ""}
         ${d.late ? `<dt>Late check-out (media estadía)</dt><dd>${fmt.format(d.late)}</dd>` : ""}
+        ${d.recargo ? `<dt>Recargo tarjeta (12%)</dt><dd>+${fmt.format(d.recargo)}</dd>` : ""}
         ${d.total ? `<dt>Total estimado</dt><dd>${fmt.format(d.total)}</dd>` : ""}
-        ${d.sena ? `<dt>${$("#fMod").value === "financiamiento" ? "Primer pago sugerido (25%)" : "Seña (25%)"}</dt><dd>${fmt.format(d.sena)}</dd>` : ""}
+        ${d.total ? (d.mod === "tarjeta" ? `<dt>Hasta 3 cuotas de</dt><dd>${fmt.format(d.cuota)}</dd>` : `<dt>${d.mod === "financiamiento" ? "Primer pago sugerido (25%)" : "Seña (25%)"}</dt><dd>${fmt.format(d.sena)}</dd>`) : ""}
       </dl>
       <p class="t-note">Guardá tu referencia <b>${d.ref}</b>: te va a servir en cualquier consulta. Para agilizar el ingreso, podés enviarnos ya tus datos de <b>pre check-in</b> (nombre completo, DNI, email y celular) por WhatsApp.</p>
       <div class="t-actions">
